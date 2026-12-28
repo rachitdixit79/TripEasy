@@ -1,0 +1,595 @@
+
+/* =====================================
+   TRIPEASY OFFERS PAGE
+===================================== */
+
+/* Global page styling */
+.offers-page {
+    background: #fffaf3;
+    color: #172b3a;
+}
+
+/* Hero section */
+.offers-hero {
+    min-height: 590px;
+    position: relative;
+    display: flex;
+    align-items: center;
+    padding: 80px 9%;
+    background-image: url("https://images.unsplash.com/photo-1524492412937-b28074a5d7da?auto=format&fit=crop&w=1800&q=90");
+    background-size: cover;
+    background-position: center;
+    overflow: hidden;
+}
+
+.offers-hero-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        90deg,
+        rgba(8, 24, 39, 0.92),
+        rgba(8, 24, 39, 0.65),
+        rgba(8, 24, 39, 0.12)
+    );
+}
+
+.offers-hero-content {
+    position: relative;
+    z-index: 2;
+    max-width: 650px;
+    color: white;
+}
+
+.offers-tag,
+.section-label {
+    display: inline-block;
+    color: #d8791d;
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 2px;
+    margin-bottom: 17px;
+}
+
+.offers-tag {
+    color: #ffc36b;
+    padding: 9px 16px;
+    border: 1px solid rgba(255, 255, 255, 0.5);
+    border-radius: 30px;
+}
+
+.offers-hero-content h1 {
+    font-size: clamp(42px, 6vw, 72px);
+    line-height: 1.1;
+    margin-bottom: 22px;
+}
+
+.offers-hero-content p {
+    max-width: 520px;
+    color: #e6edf3;
+    font-size: 17px;
+    line-height: 1.8;
+    margin-bottom: 30px;
+}
+
+.offers-main-button {
+    display: inline-block;
+    background: #ef8420;
+    color: white;
+    padding: 14px 27px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: 700;
+    transition: 0.3s;
+}
+
+.offers-main-button:hover {
+    background: #d66d0e;
+    transform: translateY(-3px);
+}
+
+.offers-hero-stamp {
+    position: absolute;
+    right: 10%;
+    bottom: 65px;
+    z-index: 2;
+    width: 145px;
+    height: 145px;
+    border: 2px solid rgba(255, 255, 255, 0.75);
+    border-radius: 50%;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    transform: rotate(-12deg);
+    background: rgba(255, 255, 255, 0.08);
+}
+
+.offers-hero-stamp span {
+    font-size: 10px;
+    letter-spacing: 2px;
+}
+
+.offers-hero-stamp strong {
+    font-size: 22px;
+    letter-spacing: 2px;
+    margin: 6px 0;
+}
+
+/* Introduction */
+.offers-intro {
+    text-align: center;
+    max-width: 780px;
+    margin: auto;
+    padding: 85px 25px 65px;
+}
+
+.offers-intro h2 {
+    font-size: 38px;
+    margin-bottom: 18px;
+    color: #142c3e;
+}
+
+.offers-intro p {
+    color: #65717c;
+    font-size: 16px;
+    line-height: 1.8;
+}
+
+/* Shared section heading */
+.offers-section-heading {
+    display: flex;
+    align-items: end;
+    justify-content: space-between;
+    gap: 20px;
+    margin-bottom: 35px;
+}
+
+.offers-section-heading h2 {
+    font-size: 34px;
+    color: #142c3e;
+}
+
+.offers-section-heading p {
+    color: #6d7881;
+    line-height: 1.7;
+    margin-top: 12px;
+    max-width: 650px;
+}
+
+.offers-section-heading > a {
+    color: #d66d0e;
+    text-decoration: none;
+    font-weight: 700;
+    white-space: nowrap;
+}
+
+/* Offer categories */
+.offer-categories {
+    padding: 65px 8%;
+    background: #f2f6f4;
+}
+
+.offer-category-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 22px;
+}
+
+.offer-category-card {
+    padding: 30px 24px;
+    border-radius: 13px;
+    text-decoration: none;
+    color: white;
+    min-height: 240px;
+    display: flex;
+    flex-direction: column;
+    transition: 0.3s;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.07);
+}
+
+.offer-category-card:hover {
+    transform: translateY(-8px);
+}
+
+.flight-offer {
+    background: linear-gradient(145deg, #1769aa, #103b68);
+}
+
+.hotel-offer {
+    background: linear-gradient(145deg, #967043, #5d442b);
+}
+
+.train-offer {
+    background: linear-gradient(145deg, #18864b, #075c35);
+}
+
+.bus-offer {
+    background: linear-gradient(145deg, #d8791d, #a94f0c);
+}
+
+.offer-category-icon {
+    font-size: 34px;
+    margin-bottom: 18px;
+}
+
+.offer-category-card h3 {
+    font-size: 21px;
+    margin-bottom: 10px;
+}
+
+.offer-category-card p {
+    color: rgba(255, 255, 255, 0.85);
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.offer-category-link {
+    margin-top: auto;
+    padding-top: 20px;
+    font-size: 13px;
+    font-weight: 700;
+}
+
+/* Coupon section */
+.coupon-section {
+    padding: 85px 8%;
+    background: #fffaf3;
+}
+
+.coupon-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+}
+
+.coupon-card {
+    background: white;
+    border-radius: 13px;
+    overflow: hidden;
+    box-shadow: 0 8px 30px rgba(20, 44, 62, 0.08);
+    border: 1px solid #eee8de;
+    transition: 0.3s;
+}
+
+.coupon-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 14px 35px rgba(20, 44, 62, 0.13);
+}
+
+.coupon-card-top {
+    padding: 19px 25px;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 13px;
+    font-weight: 800;
+    letter-spacing: 1px;
+}
+
+.coupon-card-top strong {
+    font-size: 25px;
+    opacity: 0.6;
+}
+
+.flight-coupon {
+    background: #1769aa;
+}
+
+.hotel-coupon {
+    background: #8b6940;
+}
+
+.train-coupon {
+    background: #18864b;
+}
+
+.bus-coupon {
+    background: #d8791d;
+}
+
+.coupon-card-body {
+    padding: 25px;
+}
+
+.coupon-card-body h3 {
+    font-size: 22px;
+    margin-bottom: 10px;
+    color: #142c3e;
+}
+
+.coupon-card-body p {
+    font-size: 14px;
+    color: #6d7881;
+    line-height: 1.6;
+    margin-bottom: 20px;
+}
+
+.coupon-code {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    padding: 11px 13px;
+    border: 1px dashed #d8791d;
+    background: #fff8ee;
+    border-radius: 7px;
+}
+
+.coupon-code span {
+    color: #173c55;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+.coupon-copy {
+    border: none;
+    background: #173c55;
+    color: white;
+    padding: 10px 15px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.coupon-copy:hover {
+    background: #d8791d;
+}
+
+.coupon-card-body small {
+    display: block;
+    color: #899198;
+    margin-top: 14px;
+    font-size: 11px;
+}
+
+.coupon-message {
+    margin-top: 22px;
+    color: #18864b;
+    font-weight: 700;
+    min-height: 20px;
+}
+
+/* Seasonal section */
+.seasonal-section {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    background: #edf3ee;
+    align-items: center;
+}
+
+.seasonal-image {
+    min-height: 480px;
+}
+
+.seasonal-image img {
+    width: 100%;
+    height: 100%;
+    min-height: 480px;
+    object-fit: cover;
+    display: block;
+}
+
+.seasonal-content {
+    padding: 65px 10%;
+}
+
+.seasonal-content h2 {
+    font-size: 38px;
+    color: #173c32;
+    margin-bottom: 18px;
+}
+
+.seasonal-content p {
+    color: #65756c;
+    line-height: 1.8;
+    margin-bottom: 20px;
+}
+
+.seasonal-content ul {
+    padding-left: 22px;
+    margin-bottom: 28px;
+}
+
+.seasonal-content li {
+    color: #43594c;
+    margin-bottom: 13px;
+    line-height: 1.5;
+}
+
+/* Destination cards */
+.offers-destinations {
+    padding: 85px 8%;
+    background: #fffaf3;
+}
+
+.offer-destination-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.offer-destination {
+    position: relative;
+    height: 320px;
+    border-radius: 12px;
+    overflow: hidden;
+    text-decoration: none;
+    color: white;
+}
+
+.offer-destination img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: 0.4s;
+}
+
+.offer-destination:hover img {
+    transform: scale(1.08);
+}
+
+.offer-destination::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        transparent 25%,
+        rgba(0, 0, 0, 0.8)
+    );
+}
+
+.offer-destination div {
+    position: absolute;
+    z-index: 2;
+    bottom: 25px;
+    left: 22px;
+    right: 15px;
+}
+
+.offer-destination h3 {
+    font-size: 25px;
+    margin-bottom: 7px;
+}
+
+.offer-destination p {
+    font-size: 13px;
+    color: #e5e5e5;
+}
+
+/* Terms */
+.offer-terms {
+    padding: 35px 8%;
+    background: #f0eee7;
+    text-align: center;
+}
+
+.offer-terms h2 {
+    font-size: 20px;
+    margin-bottom: 12px;
+    color: #173c55;
+}
+
+.offer-terms p {
+    max-width: 850px;
+    margin: auto;
+    font-size: 13px;
+    line-height: 1.8;
+    color: #6d7881;
+}
+
+/* Final CTA */
+.offers-cta {
+    text-align: center;
+    padding: 85px 20px;
+    color: white;
+    background: linear-gradient(120deg, #123c51, #176b62);
+}
+
+.offers-cta > span {
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 2px;
+    color: #ffc36b;
+}
+
+.offers-cta h2 {
+    font-size: 38px;
+    margin: 17px 0;
+}
+
+.offers-cta p {
+    color: #d9e9e5;
+    margin-bottom: 28px;
+}
+
+/* Responsive design */
+@media (max-width: 1000px) {
+    .offer-category-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .seasonal-content {
+        padding: 45px 7%;
+    }
+}
+
+@media (max-width: 700px) {
+    .offers-hero {
+        min-height: 520px;
+        padding: 65px 7%;
+    }
+
+    .offers-hero-stamp {
+        width: 100px;
+        height: 100px;
+        right: 7%;
+        bottom: 25px;
+    }
+
+    .offers-hero-stamp strong {
+        font-size: 16px;
+    }
+
+    .offers-intro h2,
+    .offers-section-heading h2,
+    .seasonal-content h2,
+    .offers-cta h2 {
+        font-size: 29px;
+    }
+
+    .offers-section-heading {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .offer-category-grid,
+    .coupon-grid,
+    .offer-destination-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .offer-category-card {
+        min-height: 210px;
+    }
+
+    .seasonal-section {
+        grid-template-columns: 1fr;
+    }
+
+    .seasonal-image,
+    .seasonal-image img {
+        min-height: 300px;
+        max-height: 350px;
+    }
+
+    .coupon-code {
+        flex-wrap: wrap;
+    }
+
+    .offers-destinations,
+    .coupon-section,
+    .offer-categories {
+        padding: 55px 6%;
+    }
+
+    .offer-destination {
+        height: 280px;
+    }
+}
+
+@media (max-width: 420px) {
+    .offers-hero-content h1 {
+        font-size: 39px;
+    }
+
+    .coupon-card-body {
+        padding: 18px;
+    }
+
+    .coupon-code span {
+        font-size: 13px;
+    }
+}

@@ -1,0 +1,287 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Contact Us | TripEasy</title>
+    <meta name="description" content="Contact TripEasy for questions, website support and travel-related enquiries.">
+
+    <link rel="stylesheet" href="tripeasy.css">
+
+    <style>
+        .contact-page {
+            background: #f5f8fc;
+            min-height: 100vh;
+            color: #243447;
+        }
+
+        .contact-hero {
+            background: linear-gradient(120deg, #102a43, #1769aa);
+            color: white;
+            text-align: center;
+            padding: 65px 20px;
+        }
+
+        .contact-hero h1 {
+            font-size: 38px;
+            margin-bottom: 12px;
+        }
+
+        .contact-hero p {
+            color: #e5edf5;
+        }
+
+        .contact-container {
+            max-width: 1050px;
+            margin: 45px auto;
+            padding: 0 20px;
+            display: grid;
+            grid-template-columns: 0.8fr 1.2fr;
+            gap: 25px;
+        }
+
+        .contact-info,
+        .contact-form-card {
+            background: white;
+            padding: 30px;
+            border-radius: 14px;
+            box-shadow: 0 5px 22px rgba(0,0,0,0.06);
+        }
+
+        .contact-info h2,
+        .contact-form-card h2 {
+            color: #1769aa;
+            margin-bottom: 18px;
+        }
+
+        .contact-info p {
+            line-height: 1.8;
+            color: #64748b;
+            margin-bottom: 18px;
+        }
+
+        .contact-detail {
+            border-top: 1px solid #e2e8f0;
+            padding: 16px 0;
+        }
+
+        .contact-detail strong {
+            display: block;
+            color: #102a43;
+            margin-bottom: 5px;
+        }
+
+        .contact-detail span {
+            color: #64748b;
+            font-size: 14px;
+        }
+
+        .contact-form-card label {
+            display: block;
+            font-weight: 600;
+            margin: 17px 0 7px;
+        }
+
+        .contact-form-card input,
+        .contact-form-card select,
+        .contact-form-card textarea {
+            width: 100%;
+            padding: 12px;
+            border: 1px solid #cbd5e1;
+            border-radius: 7px;
+            font: inherit;
+            outline: none;
+        }
+
+        .contact-form-card input:focus,
+        .contact-form-card select:focus,
+        .contact-form-card textarea:focus {
+            border-color: #1769aa;
+            box-shadow: 0 0 0 3px rgba(23,105,170,0.1);
+        }
+
+        .contact-form-card textarea {
+            min-height: 130px;
+            resize: vertical;
+        }
+
+        .contact-submit {
+            margin-top: 20px;
+            padding: 13px 25px;
+            background: #1769aa;
+            color: white;
+            border: none;
+            border-radius: 7px;
+            font-size: 15px;
+            font-weight: 600;
+            cursor: pointer;
+        }
+
+        .contact-submit:hover {
+            background: #102a43;
+        }
+
+        .contact-message {
+            margin-top: 15px;
+            color: #1769aa;
+            line-height: 1.6;
+        }
+
+        .contact-note {
+            margin-top: 20px;
+            background: #fff7e8;
+            padding: 15px;
+            border-radius: 7px;
+            color: #704b16;
+            font-size: 14px;
+            line-height: 1.6;
+        }
+
+        @media (max-width: 700px) {
+            .contact-container {
+                grid-template-columns: 1fr;
+                margin: 25px auto;
+            }
+
+            .contact-hero h1 {
+                font-size: 29px;
+            }
+        }
+    </style>
+</head>
+
+<body class="contact-page">
+
+    <header class="navbar">
+        <a href="index.html" class="logo">TripEasy</a>
+
+        <nav id="mainNav">
+            <a href="index.html">Home</a>
+            <a href="flight.html">Flights</a>
+            <a href="hotel.html">Hotels</a>
+            <a href="trains.html">Trains</a>
+            <a href="buses.html">Buses</a>
+            <a href="holidays.html">Holidays</a>
+            <a href="offers.html">Offers</a>
+        </nav>
+
+        <div class="account-links">
+            <a href="login.html">Login</a>
+            <a href="signup.html">Sign Up</a>
+        </div>
+
+        <button class="menu-toggle" id="menuToggle"
+                type="button" aria-label="Open navigation"
+                aria-expanded="false">
+            ☰
+        </button>
+    </header>
+
+    <section class="contact-hero">
+        <h1>Contact TripEasy</h1>
+        <p>Have a question? We're here to help you explore India.</p>
+    </section>
+
+    <main class="contact-container">
+
+        <section class="contact-info">
+            <h2>Get in Touch</h2>
+
+            <p>
+                Have questions about TripEasy, our website features
+                or a travel demonstration? Use the form to describe
+                your enquiry.
+            </p>
+
+            <div class="contact-detail">
+                <strong>Website</strong>
+                <span>www.tripeasy.online</span>
+            </div>
+
+            <div class="contact-detail">
+                <strong>Project Location</strong>
+                <span>India</span>
+            </div>
+
+            <div class="contact-detail">
+                <strong>Support</strong>
+                <span>Contact form demonstration</span>
+            </div>
+
+            <div class="contact-note">
+                TripEasy is currently a demonstration travel website.
+                The contact form does not send messages to an email
+                address or support team.
+            </div>
+        </section>
+
+        <section class="contact-form-card">
+            <h2>Send Us a Message</h2>
+
+            <form id="contactForm">
+                <label for="contactName">Your Name</label>
+                <input type="text" id="contactName"
+                       placeholder="Enter your name" required>
+
+                <label for="contactEmail">Email Address</label>
+                <input type="email" id="contactEmail"
+                       placeholder="Enter your email" required>
+
+                <label for="contactSubject">Subject</label>
+                <select id="contactSubject" required>
+                    <option value="">Select a subject</option>
+                    <option value="General Enquiry">General Enquiry</option>
+                    <option value="Website Support">Website Support</option>
+                    <option value="Travel Information">Travel Information</option>
+                    <option value="Feedback">Feedback</option>
+                    <option value="Other">Other</option>
+                </select>
+
+                <label for="contactMessage">Your Message</label>
+                <textarea id="contactMessage"
+                          placeholder="Write your message here..."
+                          required></textarea>
+
+                <button type="submit" class="contact-submit">
+                    Submit Message
+                </button>
+
+                <p id="contactStatus" class="contact-message"
+                   role="status" aria-live="polite"></p>
+            </form>
+        </section>
+
+    </main>
+
+    <script src="tripeasy.js" defer></script>
+
+    <script>
+        const contactForm = document.getElementById("contactForm");
+
+        contactForm.addEventListener("submit", function(event) {
+            event.preventDefault();
+
+            const name = document.getElementById("contactName").value.trim();
+            const email = document.getElementById("contactEmail").value.trim();
+            const subject = document.getElementById("contactSubject").value;
+            const message = document.getElementById("contactMessage").value.trim();
+
+            if (!name || !email || !subject || !message) {
+                document.getElementById("contactStatus").textContent =
+                    "Please complete all fields.";
+                return;
+            }
+
+            document.getElementById("contactStatus").textContent =
+                "Thank you, " + name +
+                "! Your message has been demonstrated successfully. " +
+                "It has not been sent to a support team.";
+
+            contactForm.reset();
+        });
+    </script>
+
+</body>
+</html>

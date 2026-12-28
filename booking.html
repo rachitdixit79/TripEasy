@@ -1,56 +1,412 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>TripEasy | Confirm Booking</title>
-    <link rel="stylesheet" href="tripeasy.css">
-</head>
-<body>
 
-    <header class="navbar">
-        <a href="index.html" class="logo">✈️ TripEasy</a>
-        <nav>
-            <a href="flight.html">Flights</a>
-            <a href="hotel.html">Hotels</a>
-            <a href="trains.html">Trains</a>
-            <a href="buses.html">Buses</a>
-            <a href="holidays.html">Holidays</a>
-            <a href="offers.html">Offers</a>
-        </nav>
-        <div class="account-links">
-            <a href="login.html" class="login-btn">Login</a>
-            <a href="signup.html" class="signup-btn">Sign Up</a>
+    <title>Complete Your Booking | TripEasy India</title>
+    <meta name="description" content="Review your TripEasy travel details and enter passenger information.">
+
+    <link rel="stylesheet" href="tripeasy.css">
+    <link rel="stylesheet" href="booking.css">
+
+    <script src="destinations.js" defer></script>
+    <script src="tripeasy.js" defer></script>
+    <script src="booking.js" defer></script>
+</head>
+
+<body class="booking-page">
+
+    <!-- Header -->
+    <header class="booking-header">
+
+        <a href="index.html" class="logo">
+            TripEasy<span>.</span>
+        </a>
+
+        <div class="booking-header-right">
+            <span>🔒 Secure Booking Experience</span>
+            <a href="index.html">← Back to Home</a>
         </div>
+
     </header>
 
-    <div class="booking-container">
-        <h1>Complete Your Booking</h1>
-        <div id="bookingDetails"></div>
+    <main class="booking-main">
 
-        <h2>Passenger Details</h2>
-        <form id="passengerForm">
-            <label for="name">Full Name</label>
-            <input type="text" id="name" placeholder="Enter your full name" required>
+        <!-- Page Heading -->
+        <section class="booking-heading">
+            <span class="booking-label">TRIPEASY TRAVEL PLANNER</span>
 
-            <label for="email">Email Address</label>
-            <input type="email" id="email" placeholder="you@example.com" required>
+            <h1>Complete Your Journey</h1>
 
-            <label for="phone">Phone Number</label>
-            <input type="tel" id="phone" placeholder="+91 98765 43210" required>
+            <p>
+                Review your travel details and enter passenger information
+                to prepare your demo booking.
+            </p>
+        </section>
 
-            <button type="submit">Confirm Booking</button>
-        </form>
+        <!-- Booking Progress -->
+        <section class="booking-progress">
 
-        <p id="message"></p>
-    </div>
+            <div class="progress-step active">
+                <span>1</span>
+                <p>Travel Details</p>
+            </div>
 
-    <footer>
-        <p>© 2026 TripEasy | Your journey starts here.</p>
+            <div class="progress-line"></div>
+
+            <div class="progress-step active">
+                <span>2</span>
+                <p>Passenger Details</p>
+            </div>
+
+            <div class="progress-line"></div>
+
+            <div class="progress-step">
+                <span>3</span>
+                <p>Confirmation</p>
+            </div>
+
+        </section>
+
+        <div class="booking-layout">
+
+            <!-- Left Column -->
+            <section class="booking-form-column">
+
+                <!-- Travel Summary -->
+                <div class="booking-card">
+
+                    <div class="booking-card-heading">
+                        <div>
+                            <span class="booking-small-label">YOUR JOURNEY</span>
+                            <h2>Travel Summary</h2>
+                        </div>
+
+                        <span class="booking-icon">🧳</span>
+                    </div>
+
+                    <div class="travel-summary">
+
+                        <div class="summary-item">
+                            <span>Travel Type</span>
+                            <strong id="summaryType">Not selected</strong>
+                        </div>
+
+                        <div class="summary-route">
+                            <div>
+                                <span>FROM</span>
+                                <h3 id="summaryFrom">Not selected</h3>
+                            </div>
+
+                            <span class="summary-arrow">→</span>
+
+                            <div>
+                                <span>TO</span>
+                                <h3 id="summaryTo">Not selected</h3>
+                            </div>
+                        </div>
+
+                        <div class="summary-details">
+
+                            <div class="summary-item">
+                                <span>Journey Date</span>
+                                <strong id="summaryDate">Not selected</strong>
+                            </div>
+
+                            <div class="summary-item">
+                                <span>Travellers / Guests</span>
+                                <strong id="summaryTravellers">1</strong>
+                            </div>
+
+                            <div class="summary-item" id="checkoutSummary" hidden>
+                                <span>Check-out Date</span>
+                                <strong id="summaryCheckout">Not selected</strong>
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                    <p class="booking-edit-note">
+                        Need to change something?
+                        <a href="index.html">Return to TripEasy</a>
+                    </p>
+
+                </div>
+
+                <!-- Passenger Details -->
+                <div class="booking-card">
+
+                    <div class="booking-card-heading">
+                        <div>
+                            <span class="booking-small-label">TRAVELLER INFORMATION</span>
+                            <h2>Passenger Details</h2>
+                        </div>
+
+                        <span class="booking-icon">👤</span>
+                    </div>
+
+                    <form id="bookingForm" novalidate>
+
+                        <div class="booking-form-grid">
+
+                            <div class="booking-field">
+                                <label for="passengerName">Full Name *</label>
+
+                                <input
+                                    type="text"
+                                    id="passengerName"
+                                    name="passengerName"
+                                    placeholder="Enter full name"
+                                    autocomplete="name"
+                                    required
+                                >
+
+                                <small class="booking-error" id="passengerNameError"></small>
+                            </div>
+
+                            <div class="booking-field">
+                                <label for="passengerAge">Age *</label>
+
+                                <input
+                                    type="number"
+                                    id="passengerAge"
+                                    name="passengerAge"
+                                    placeholder="Enter age"
+                                    min="1"
+                                    max="120"
+                                    required
+                                >
+
+                                <small class="booking-error" id="passengerAgeError"></small>
+                            </div>
+
+                            <div class="booking-field">
+                                <label for="passengerGender">Gender *</label>
+
+                                <select
+                                    id="passengerGender"
+                                    name="passengerGender"
+                                    required
+                                >
+                                    <option value="">Select gender</option>
+                                    <option value="Male">Male</option>
+                                    <option value="Female">Female</option>
+                                    <option value="Other">Other</option>
+                                    <option value="Prefer not to say">Prefer not to say</option>
+                                </select>
+
+                                <small class="booking-error" id="passengerGenderError"></small>
+                            </div>
+
+                            <div class="booking-field">
+                                <label for="passengerNationality">Nationality</label>
+
+                                <select
+                                    id="passengerNationality"
+                                    name="nationality"
+                                >
+                                    <option value="Indian">Indian</option>
+                                    <option value="Other">Other</option>
+                                </select>
+                            </div>
+
+                        </div>
+
+                        <!-- Contact Details -->
+                        <div class="booking-subheading">
+                            <h3>Contact Information</h3>
+                            <p>Enter details for booking communication.</p>
+                        </div>
+
+                        <div class="booking-form-grid">
+
+                            <div class="booking-field">
+                                <label for="bookingEmail">Email Address *</label>
+
+                                <input
+                                    type="email"
+                                    id="bookingEmail"
+                                    name="email"
+                                    placeholder="example@email.com"
+                                    autocomplete="email"
+                                    required
+                                >
+
+                                <small class="booking-error" id="bookingEmailError"></small>
+                            </div>
+
+                            <div class="booking-field">
+                                <label for="bookingPhone">Mobile Number *</label>
+
+                                <input
+                                    type="tel"
+                                    id="bookingPhone"
+                                    name="phone"
+                                    placeholder="Enter 10-digit mobile number"
+                                    inputmode="numeric"
+                                    maxlength="10"
+                                    autocomplete="tel-national"
+                                    required
+                                >
+
+                                <small class="booking-error" id="bookingPhoneError"></small>
+                            </div>
+
+                        </div>
+
+                        <!-- Special Request -->
+                        <div class="booking-field special-request">
+                            <label for="specialRequest">
+                                Special Requests (Optional)
+                            </label>
+
+                            <textarea
+                                id="specialRequest"
+                                name="specialRequest"
+                                rows="4"
+                                placeholder="Enter any special travel requirements..."
+                            ></textarea>
+                        </div>
+
+                        <!-- Terms -->
+                        <div class="booking-terms">
+
+                            <label>
+                                <input
+                                    type="checkbox"
+                                    id="bookingAgreement"
+                                    required
+                                >
+
+                                <span>
+                                    I confirm that the information entered above is correct.
+                                </span>
+                            </label>
+
+                            <small class="booking-error" id="bookingAgreementError"></small>
+
+                        </div>
+
+                        <!-- Submit -->
+                        <button type="submit" class="booking-submit-button">
+                            Confirm Demo Booking →
+                        </button>
+
+                        <p class="booking-form-message" id="bookingFormMessage"
+                            aria-live="polite"></p>
+
+                    </form>
+
+                </div>
+
+            </section>
+
+            <!-- Right Column -->
+            <aside class="booking-sidebar">
+
+                <!-- Price Information -->
+                <div class="booking-card price-card">
+
+                    <span class="booking-small-label">BOOKING OVERVIEW</span>
+
+                    <h2>Price Details</h2>
+
+                    <div class="price-row">
+                        <span>Base Fare</span>
+                        <strong id="baseFare">₹0</strong>
+                    </div>
+
+                    <div class="price-row">
+                        <span>Taxes and Fees</span>
+                        <strong id="bookingTaxes">₹0</strong>
+                    </div>
+
+                    <div class="price-row">
+                        <span>Convenience Fee</span>
+                        <strong id="convenienceFee">₹0</strong>
+                    </div>
+
+                    <div class="price-divider"></div>
+
+                    <div class="price-total">
+                        <span>Estimated Total</span>
+                        <strong id="bookingTotal">₹0</strong>
+                    </div>
+
+                    <p class="price-disclaimer">
+                        Illustrative estimates only. No real fare or
+                        availability is confirmed.
+                    </p>
+
+                </div>
+
+                <!-- Booking Information -->
+                <div class="booking-card help-card">
+
+                    <h3>Before You Continue</h3>
+
+                    <ul>
+                        <li>Check your passenger information carefully.</li>
+                        <li>Keep your contact details correct.</li>
+                        <li>Review the journey details before submitting.</li>
+                        <li>This demonstration does not issue real tickets.</li>
+                    </ul>
+
+                </div>
+
+                <!-- Support -->
+                <div class="booking-support">
+                    <span>💬</span>
+
+                    <div>
+                        <h3>Need Help?</h3>
+                        <p>Review your details before confirming your demo booking.</p>
+                    </div>
+                </div>
+
+            </aside>
+
+        </div>
+
+        <!-- Confirmation Area -->
+        <section class="booking-confirmation" id="bookingConfirmation" hidden>
+
+            <div class="confirmation-icon">✓</div>
+
+            <span class="booking-small-label">DEMO BOOKING COMPLETE</span>
+
+            <h2>Your Booking Details Are Ready!</h2>
+
+            <p>
+                Your demonstration booking has been created locally.
+                No ticket has been issued and no payment has been processed.
+            </p>
+
+            <div class="confirmation-reference">
+                <span>Demo Booking Reference</span>
+                <strong id="bookingReference">TE-DEMO</strong>
+            </div>
+
+            <button type="button" id="newBookingButton">
+                Plan Another Journey
+            </button>
+
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="booking-footer">
+        <a href="index.html" class="logo">TripEasy<span>.</span></a>
+
+        <p>
+            © <span id="currentYear"></span> TripEasy.
+            Made for exploring Incredible India.
+        </p>
     </footer>
 
-    <script src="https://cloudflare.com"></script>
-    <script src="tripeasy.js"></script>
-    <script src="booking.js"></script>
 </body>
 </html>

@@ -1,16 +1,37 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Holiday Packages | TripEasy</title>
-    <link rel="stylesheet" href="tripeasy.css">
-</head>
-<body>
 
+    <title>Explore Indian Holidays and Destinations | TripEasy</title>
+
+    <meta name="description" content="Explore all 28 Indian states and 8 Union Territories with TripEasy. Discover Indian culture, heritage, adventure, beaches, mountains and holiday destinations.">
+
+    <link rel="canonical" href="https://tripeasy.online/holidays.html">
+
+    <link rel="stylesheet" href="tripeasy.css">
+    <link rel="stylesheet" href="holidays.css">
+
+    <script src="destinations.js" defer></script>
+    <script src="tripeasy.js" defer></script>
+</head>
+
+<body class="holiday-page">
+
+    <!-- Announcement Bar -->
+    <div class="announcement-bar">
+        <p>Incredible India awaits! Discover your next holiday with TripEasy.</p>
+    </div>
+
+    <!-- Navigation -->
     <header class="navbar">
-        <a href="index.html" class="logo">✈️ TripEasy</a>
-        <nav>
+
+        <a href="index.html" class="logo">TripEasy<span>.</span></a>
+
+        <nav id="mainNav">
+            <a href="index.html">Home</a>
             <a href="flight.html">Flights</a>
             <a href="hotel.html">Hotels</a>
             <a href="trains.html">Trains</a>
@@ -18,52 +39,751 @@
             <a href="holidays.html" class="active">Holidays</a>
             <a href="offers.html">Offers</a>
         </nav>
+
         <div class="account-links">
-            <a href="login.html" class="login-btn">Login</a>
+            <a href="login.html">Login</a>
             <a href="signup.html" class="signup-btn">Sign Up</a>
         </div>
+
+        <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">
+            ☰
+        </button>
+
     </header>
 
-    <section class="hero">
-        <div class="hero-content">
-            <h1>Your Next Adventure Starts Here 🌍</h1>
-            <p>Explore curated holiday ideas for your next getaway.</p>
-            <a href="#packages" class="hero-cta">Explore Packages</a>
-        </div>
-    </section>
+    <main>
 
-    <section class="destinations" id="packages">
-        <h2>Popular Holiday Packages</h2>
-        <div class="destination-grid">
-            <div class="destination-card goa">
-                <div>
-                    <h3>Goa Beach Escape</h3>
-                    <p>3 days · Beaches · Local sightseeing<br><strong>From ₹4,999</strong></p>
-                    <a href="booking.html?type=Holiday&package=Goa+Beach+Escape&price=4999">View Package →</a>
-                </div>
-            </div>
-            <div class="destination-card jaipur">
-                <div>
-                    <h3>Royal Jaipur</h3>
-                    <p>3 days · Forts · Culture<br><strong>From ₹5,999</strong></p>
-                    <a href="booking.html?type=Holiday&package=Royal+Jaipur&price=5999">View Package →</a>
-                </div>
-            </div>
-            <div class="destination-card manali">
-                <div>
-                    <h3>Manali Mountain Trip</h3>
-                    <p>4 days · Mountains · Nature<br><strong>From ₹6,999</strong></p>
-                    <a href="booking.html?type=Holiday&package=Manali+Mountain+Trip&price=6999">View Package →</a>
-                </div>
-            </div>
-        </div>
-    </section>
+        <!-- Hero Section -->
+        <section class="holiday-hero">
 
-    <footer>
-        <p>© 2026 TripEasy | Discover curated holiday ideas.</p>
+            <div class="holiday-hero-content">
+
+                <span class="holiday-eyebrow">Discover Incredible India</span>
+
+                <h1>One Country. Endless Experiences.</h1>
+
+                <p>
+                    From the snow-covered Himalayas to tropical beaches,
+                    royal palaces, ancient temples and vibrant cities,
+                    discover the incredible diversity of India.
+                </p>
+
+                <a href="#indian-destinations" class="holiday-hero-btn">
+                    Explore Destinations
+                </a>
+
+            </div>
+
+        </section>
+
+        <!-- Introduction -->
+        <section class="holiday-intro">
+
+            <div class="holiday-intro-content">
+
+                <span>Welcome to India</span>
+
+                <h2>Experience the Beauty of Every Region</h2>
+
+                <p>
+                    India is a land of different languages, traditions,
+                    landscapes, cuisines and cultures. Every state and
+                    Union Territory has its own identity and travel
+                    experiences.
+                </p>
+
+                <p>
+                    TripEasy brings these destinations together so you
+                    can explore India's diversity and plan your next
+                    memorable holiday.
+                </p>
+
+            </div>
+
+            <div class="holiday-stats">
+
+                <div class="holiday-stat">
+                    <strong>28</strong>
+                    <span>States</span>
+                </div>
+
+                <div class="holiday-stat">
+                    <strong>8</strong>
+                    <span>Union Territories</span>
+                </div>
+
+                <div class="holiday-stat">
+                    <strong>5</strong>
+                    <span>Major Regions</span>
+                </div>
+
+                <div class="holiday-stat">
+                    <strong>1</strong>
+                    <span>Incredible India</span>
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- Regional Destinations -->
+        <section class="holiday-section" id="indian-destinations">
+
+            <div class="holiday-section-heading">
+
+                <span>Explore by Region</span>
+
+                <h2>Discover India's Five Regions</h2>
+
+                <p>
+                    Start your journey by exploring the unique
+                    destinations of North, South, East, West and
+                    Central India.
+                </p>
+
+            </div>
+
+            <div class="region-grid">
+
+                <a href="#north-india" class="region-card north-region">
+
+                    <div class="region-overlay">
+                        <span>Mountains and Heritage</span>
+                        <h3>North India</h3>
+                        <p>Explore Himalayan landscapes and historic cities.</p>
+                    </div>
+
+                </a>
+
+                <a href="#south-india" class="region-card south-region">
+
+                    <div class="region-overlay">
+                        <span>Temples and Beaches</span>
+                        <h3>South India</h3>
+                        <p>Discover coastal beauty and ancient traditions.</p>
+                    </div>
+
+                </a>
+
+                <a href="#east-india" class="region-card east-region">
+
+                    <div class="region-overlay">
+                        <span>Nature and Culture</span>
+                        <h3>East India</h3>
+                        <p>Experience green landscapes and cultural heritage.</p>
+                    </div>
+
+                </a>
+
+                <a href="#west-india" class="region-card west-region">
+
+                    <div class="region-overlay">
+                        <span>Deserts and Coastlines</span>
+                        <h3>West India</h3>
+                        <p>Discover royal Rajasthan and coastal destinations.</p>
+                    </div>
+
+                </a>
+
+                <a href="#central-india" class="region-card central-region">
+
+                    <div class="region-overlay">
+                        <span>Wildlife and Heritage</span>
+                        <h3>Central India</h3>
+                        <p>Explore forests, historic sites and wildlife.</p>
+                    </div>
+
+                </a>
+
+            </div>
+
+        </section>
+
+        <!-- North India -->
+        <section class="holiday-section regional-section" id="north-india">
+
+            <div class="holiday-section-heading">
+
+                <span>Region One</span>
+
+                <h2>Explore North India</h2>
+
+                <p>
+                    Discover mountains, historic monuments,
+                    spiritual destinations and vibrant cities.
+                </p>
+
+            </div>
+
+            <div class="holiday-destination-grid">
+
+                <article class="holiday-destination-card">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1595815771614-ade9d652a65d?auto=format&fit=crop&w=900&q=85"
+                        alt="Himalayan mountains in Himachal Pradesh"
+                        loading="lazy"
+                    >
+
+                    <div class="destination-content">
+                        <span>Himachal Pradesh</span>
+                        <h3>Mountains and Valleys</h3>
+                        <p>Explore Shimla, Manali, Dharamshala and mountain landscapes.</p>
+                        <a href="holidays.html?state=Himachal%20Pradesh">Explore State</a>
+                    </div>
+
+                </article>
+
+                <article class="holiday-destination-card">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1477587458883-47145ed94245?auto=format&fit=crop&w=900&q=85"
+                        alt="Historic palace in Rajasthan"
+                        loading="lazy"
+                    >
+
+                    <div class="destination-content">
+                        <span>Rajasthan</span>
+                        <h3>Royal Heritage</h3>
+                        <p>Discover Jaipur, Udaipur, Jaisalmer and magnificent forts.</p>
+                        <a href="holidays.html?state=Rajasthan">Explore State</a>
+                    </div>
+
+                </article>
+
+                <article class="holiday-destination-card">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1564507592333-c60657eea523?auto=format&fit=crop&w=900&q=85"
+                        alt="Taj Mahal in Agra"
+                        loading="lazy"
+                    >
+
+                    <div class="destination-content">
+                        <span>Uttar Pradesh</span>
+                        <h3>History and Spirituality</h3>
+                        <p>Visit Agra, Varanasi, Ayodhya and Lucknow.</p>
+                        <a href="holidays.html?state=Uttar%20Pradesh">Explore State</a>
+                    </div>
+
+                </article>
+
+                <article class="holiday-destination-card">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?auto=format&fit=crop&w=900&q=85"
+                        alt="Mountain landscape in Kashmir"
+                        loading="lazy"
+                    >
+
+                    <div class="destination-content">
+                        <span>Jammu and Kashmir</span>
+                        <h3>Paradise in the Mountains</h3>
+                        <p>Discover Srinagar, Gulmarg and beautiful valleys.</p>
+                        <a href="holidays.html?state=Jammu%20and%20Kashmir">Explore Territory</a>
+                    </div>
+
+                </article>
+
+            </div>
+
+        </section>
+
+        <!-- South India -->
+        <section class="holiday-section regional-section" id="south-india">
+
+            <div class="holiday-section-heading">
+
+                <span>Region Two</span>
+
+                <h2>Explore South India</h2>
+
+                <p>
+                    Experience beaches, backwaters, temples,
+                    hill stations and rich cultural traditions.
+                </p>
+
+            </div>
+
+            <div class="holiday-destination-grid">
+
+                <article class="holiday-destination-card">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1602216056096-3b40cc0c9944?auto=format&fit=crop&w=900&q=85"
+                        alt="Kerala green landscape and backwaters"
+                        loading="lazy"
+                    >
+
+                    <div class="destination-content">
+                        <span>Kerala</span>
+                        <h3>Backwaters and Green Hills</h3>
+                        <p>Explore Munnar, Alleppey, Kochi and Kerala's natural beauty.</p>
+                        <a href="holidays.html?state=Kerala">Explore State</a>
+                    </div>
+
+                </article>
+
+                <article class="holiday-destination-card">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1514222134-b57cbb8ce073?auto=format&fit=crop&w=900&q=85"
+                        alt="Temple architecture in Tamil Nadu"
+                        loading="lazy"
+                    >
+
+                    <div class="destination-content">
+                        <span>Tamil Nadu</span>
+                        <h3>Temples and Traditions</h3>
+                        <p>Discover Chennai, Madurai, Ooty and historic temples.</p>
+                        <a href="holidays.html?state=Tamil%20Nadu">Explore State</a>
+                    </div>
+
+                </article>
+
+                <article class="holiday-destination-card">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?auto=format&fit=crop&w=900&q=85"
+                        alt="Goa beach"
+                        loading="lazy"
+                    >
+
+                    <div class="destination-content">
+                        <span>Goa</span>
+                        <h3>Beaches and Coastal Life</h3>
+                        <p>Enjoy beaches, Portuguese heritage and coastal experiences.</p>
+                        <a href="holidays.html?state=Goa">Explore State</a>
+                    </div>
+
+                </article>
+
+                <article class="holiday-destination-card">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1561361513-2d000a50f0dc?auto=format&fit=crop&w=900&q=85"
+                        alt="Traditional Indian palace architecture"
+                        loading="lazy"
+                    >
+
+                    <div class="destination-content">
+                        <span>Karnataka</span>
+                        <h3>Heritage and Technology</h3>
+                        <p>Explore Bengaluru, Mysuru, Hampi and Coorg.</p>
+                        <a href="holidays.html?state=Karnataka">Explore State</a>
+                    </div>
+
+                </article>
+
+            </div>
+
+        </section>
+
+        <!-- East India -->
+        <section class="holiday-section regional-section" id="east-india">
+
+            <div class="holiday-section-heading">
+
+                <span>Region Three</span>
+
+                <h2>Explore East India</h2>
+
+                <p>
+                    Discover tea gardens, wildlife, cultural
+                    traditions and beautiful landscapes.
+                </p>
+
+            </div>
+
+            <div class="holiday-destination-grid">
+
+                <article class="holiday-destination-card">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1544735716-392fe2489ffa?auto=format&fit=crop&w=900&q=85"
+                        alt="Mountain landscape in Sikkim"
+                        loading="lazy"
+                    >
+
+                    <div class="destination-content">
+                        <span>Sikkim</span>
+                        <h3>Mountain Adventures</h3>
+                        <p>Discover Gangtok, monasteries and Himalayan views.</p>
+                        <a href="holidays.html?state=Sikkim">Explore State</a>
+                    </div>
+
+                </article>
+
+                <article class="holiday-destination-card">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1524492412937-b28074a5d7da?auto=format&fit=crop&w=900&q=85"
+                        alt="Indian historical architecture"
+                        loading="lazy"
+                    >
+
+                    <div class="destination-content">
+                        <span>Odisha</span>
+                        <h3>Temples and Coastlines</h3>
+                        <p>Explore Bhubaneswar, Puri and Konark.</p>
+                        <a href="holidays.html?state=Odisha">Explore State</a>
+                    </div>
+
+                </article>
+
+                <article class="holiday-destination-card">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1500534623283-312aade485b7?auto=format&fit=crop&w=900&q=85"
+                        alt="Green natural landscape"
+                        loading="lazy"
+                    >
+
+                    <div class="destination-content">
+                        <span>Meghalaya</span>
+                        <h3>Clouds and Waterfalls</h3>
+                        <p>Visit Shillong, Cherrapunji and living root bridges.</p>
+                        <a href="holidays.html?state=Meghalaya">Explore State</a>
+                    </div>
+
+                </article>
+
+                <article class="holiday-destination-card">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=900&q=85"
+                        alt="Nature landscape in Assam"
+                        loading="lazy"
+                    >
+
+                    <div class="destination-content">
+                        <span>Assam</span>
+                        <h3>Wildlife and Tea Gardens</h3>
+                        <p>Discover Guwahati, Kaziranga and tea estates.</p>
+                        <a href="holidays.html?state=Assam">Explore State</a>
+                    </div>
+
+                </article>
+
+            </div>
+
+        </section>
+
+        <!-- West India -->
+        <section class="holiday-section regional-section" id="west-india">
+
+            <div class="holiday-section-heading">
+
+                <span>Region Four</span>
+
+                <h2>Explore West India</h2>
+
+                <p>
+                    Enjoy deserts, beaches, heritage cities,
+                    festivals and unique regional food.
+                </p>
+
+            </div>
+
+            <div class="holiday-destination-grid">
+
+                <article class="holiday-destination-card">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1514222134-b57cbb8ce073?auto=format&fit=crop&w=900&q=85"
+                        alt="Indian heritage architecture"
+                        loading="lazy"
+                    >
+
+                    <div class="destination-content">
+                        <span>Gujarat</span>
+                        <h3>Culture and White Desert</h3>
+                        <p>Explore the Rann of Kutch, Ahmedabad and Gir.</p>
+                        <a href="holidays.html?state=Gujarat">Explore State</a>
+                    </div>
+
+                </article>
+
+                <article class="holiday-destination-card">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1533105079780-92b9be482077?auto=format&fit=crop&w=900&q=85"
+                        alt="Coastal travel destination"
+                        loading="lazy"
+                    >
+
+                    <div class="destination-content">
+                        <span>Maharashtra</span>
+                        <h3>City and Nature Experiences</h3>
+                        <p>Visit Mumbai, Pune, Lonavala and Ajanta caves.</p>
+                        <a href="holidays.html?state=Maharashtra">Explore State</a>
+                    </div>
+
+                </article>
+
+                <article class="holiday-destination-card">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1477587458883-47145ed94245?auto=format&fit=crop&w=900&q=85"
+                        alt="Rajasthan heritage architecture"
+                        loading="lazy"
+                    >
+
+                    <div class="destination-content">
+                        <span>Rajasthan</span>
+                        <h3>Desert and Royal Palaces</h3>
+                        <p>Experience Jaipur, Jodhpur and the Thar Desert.</p>
+                        <a href="holidays.html?state=Rajasthan">Explore State</a>
+                    </div>
+
+                </article>
+
+            </div>
+
+        </section>
+
+        <!-- Central India -->
+        <section class="holiday-section regional-section" id="central-india">
+
+            <div class="holiday-section-heading">
+
+                <span>Region Five</span>
+
+                <h2>Explore Central India</h2>
+
+                <p>
+                    Discover ancient temples, forests,
+                    national parks and cultural heritage.
+                </p>
+
+            </div>
+
+            <div class="holiday-destination-grid">
+
+                <article class="holiday-destination-card">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=900&q=85"
+                        alt="Green forest landscape"
+                        loading="lazy"
+                    >
+
+                    <div class="destination-content">
+                        <span>Madhya Pradesh</span>
+                        <h3>The Heart of Incredible India</h3>
+                        <p>Explore Bhopal, Khajuraho, Sanchi and wildlife parks.</p>
+                        <a href="holidays.html?state=Madhya%20Pradesh">Explore State</a>
+                    </div>
+
+                </article>
+
+                <article class="holiday-destination-card">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1448375240586-882707db888b?auto=format&fit=crop&w=900&q=85"
+                        alt="Indian forest landscape"
+                        loading="lazy"
+                    >
+
+                    <div class="destination-content">
+                        <span>Chhattisgarh</span>
+                        <h3>Forests and Waterfalls</h3>
+                        <p>Discover Chitrakote, Bastar and natural landscapes.</p>
+                        <a href="holidays.html?state=Chhattisgarh">Explore State</a>
+                    </div>
+
+                </article>
+
+            </div>
+
+        </section>
+
+        <!-- All States and Territories -->
+        <section class="holiday-section all-india-section">
+
+            <div class="holiday-section-heading">
+
+                <span>Complete India Explorer</span>
+
+                <h2>Explore All 28 States and 8 Union Territories</h2>
+
+                <p>
+                    Search for your favourite Indian destination
+                    and discover its attractions, food and travel details.
+                </p>
+
+            </div>
+
+            <div class="holiday-search">
+
+                <input
+                    type="search"
+                    id="holidayStateSearch"
+                    placeholder="Search state or Union Territory..."
+                    aria-label="Search Indian states and Union Territories"
+                >
+
+            </div>
+
+            <h3 class="holiday-subheading">28 Indian States</h3>
+
+            <div class="holiday-state-grid" id="holidayStatesGrid">
+
+                <!-- State cards will be generated using JavaScript -->
+
+            </div>
+
+            <h3 class="holiday-subheading">8 Union Territories</h3>
+
+            <div class="holiday-state-grid" id="holidayTerritoriesGrid">
+
+                <!-- Union Territory cards will be generated using JavaScript -->
+
+            </div>
+
+            <p id="holidaySearchMessage" class="holiday-search-message" aria-live="polite"></p>
+
+        </section>
+
+        <!-- Travel Experiences -->
+        <section class="holiday-section experience-section">
+
+            <div class="holiday-section-heading">
+
+                <span>Choose Your Experience</span>
+
+                <h2>What Kind of Holiday Do You Want?</h2>
+
+                <p>
+                    Find a travel experience that matches
+                    your interests and travel style.
+                </p>
+
+            </div>
+
+            <div class="holiday-experience-grid">
+
+                <article class="holiday-experience-card">
+                    <div>🏔️</div>
+                    <h3>Mountain Holidays</h3>
+                    <p>Discover hill stations and Himalayan landscapes.</p>
+                </article>
+
+                <article class="holiday-experience-card">
+                    <div>🏖️</div>
+                    <h3>Beach Holidays</h3>
+                    <p>Relax along India's beautiful coastlines.</p>
+                </article>
+
+                <article class="holiday-experience-card">
+                    <div>🏰</div>
+                    <h3>Heritage Holidays</h3>
+                    <p>Explore forts, palaces and historic monuments.</p>
+                </article>
+
+                <article class="holiday-experience-card">
+                    <div>🐅</div>
+                    <h3>Wildlife Holidays</h3>
+                    <p>Experience national parks and nature reserves.</p>
+                </article>
+
+                <article class="holiday-experience-card">
+                    <div>🛕</div>
+                    <h3>Spiritual Holidays</h3>
+                    <p>Visit temples, pilgrimage sites and sacred cities.</p>
+                </article>
+
+                <article class="holiday-experience-card">
+                    <div>🍛</div>
+                    <h3>Food and Culture</h3>
+                    <p>Discover India's regional cuisine and traditions.</p>
+                </article>
+
+            </div>
+
+        </section>
+
+        <!-- Holiday Planning -->
+        <section class="holiday-planning">
+
+            <div class="holiday-planning-content">
+
+                <span>Plan With TripEasy</span>
+
+                <h2>Make Your Next Indian Holiday Memorable</h2>
+
+                <p>
+                    Choose your destination, explore travel options
+                    and discover places worth visiting.
+                </p>
+
+                <div class="holiday-planning-links">
+
+                    <a href="flight.html">Book Flights</a>
+
+                    <a href="hotel.html">Find Hotels</a>
+
+                    <a href="trains.html">Explore Trains</a>
+
+                    <a href="buses.html">Find Buses</a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+
+        <div class="footer-content">
+
+            <div class="footer-brand">
+
+                <a href="index.html" class="logo">TripEasy<span>.</span></a>
+
+                <p>
+                    Explore India, discover destinations and
+                    make every journey memorable.
+                </p>
+
+            </div>
+
+            <div class="footer-links">
+
+                <h3>Travel</h3>
+
+                <a href="flight.html">Flights</a>
+                <a href="hotel.html">Hotels</a>
+                <a href="trains.html">Trains</a>
+                <a href="buses.html">Buses</a>
+
+            </div>
+
+            <div class="footer-links">
+
+                <h3>Explore</h3>
+
+                <a href="holidays.html">Holidays</a>
+                <a href="offers.html">Offers</a>
+                <a href="login.html">Login</a>
+                <a href="signup.html">Sign Up</a>
+
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+
+            <p>© <span id="currentYear"></span> TripEasy. All rights reserved.</p>
+
+            <p>Made for exploring Incredible India.</p>
+
+        </div>
+
     </footer>
 
-    <script src="https://cloudflare.com"></script>
-    <script src="tripeasy.js"></script>
 </body>
 </html>

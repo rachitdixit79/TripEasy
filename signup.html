@@ -4,51 +4,256 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>TripEasy | Sign Up</title>
-    <link rel="stylesheet" href="tripeasy.css">
-</head>
-<body>
 
-    <header class="navbar">
-        <a href="index.html" class="logo">✈️ TripEasy</a>
-        <nav>
-            <a href="flight.html">Flights</a>
-            <a href="hotel.html">Hotels</a>
-            <a href="trains.html">Trains</a>
-            <a href="buses.html">Buses</a>
-            <a href="holidays.html">Holidays</a>
-            <a href="offers.html">Offers</a>
-        </nav>
-        <div class="account-links">
-            <a href="login.html" class="login-btn">Login</a>
-            <a href="signup.html" class="signup-btn">Sign Up</a>
-        </div>
+    <title>Create Account | TripEasy India</title>
+    <meta name="description" content="Create your TripEasy account and start exploring destinations across India.">
+
+    <link rel="stylesheet" href="tripeasy.css">
+    <link rel="stylesheet" href="auth.css">
+
+    <script src="destinations.js" defer></script>
+    <script src="tripeasy.js" defer></script>
+</head>
+
+<body class="auth-page signup-page">
+
+    <header class="auth-navbar">
+        <a href="index.html" class="logo">TripEasy<span>.</span></a>
+
+        <a href="index.html" class="back-home">
+            ← Back to Home
+        </a>
     </header>
 
-    <div class="login-container">
-        <h1>Create Your Account</h1>
-        <p>Join TripEasy and explore the world!</p>
+    <main class="signup-main">
 
-        <form id="signupForm">
-            <label for="signupName">Full Name</label>
-            <input type="text" id="signupName" placeholder="Enter your full name" required>
+        <!-- Signup Introduction -->
+        <section class="signup-intro">
 
-            <label for="signupEmail">Email Address</label>
-            <input type="email" id="signupEmail" placeholder="Enter your email" required>
+            <span class="auth-tag">JOIN THE TRAVEL COMMUNITY</span>
 
-            <label for="signupPassword">Password</label>
-            <input type="password" id="signupPassword" placeholder="Min 8 chars, 1 uppercase, 1 number" required>
+            <h1>Discover India.<br>One Journey at a Time.</h1>
 
-            <label for="confirmPassword">Confirm Password</label>
-            <input type="password" id="confirmPassword" placeholder="Re-enter your password" required>
+            <p>
+                Create your TripEasy account and start exploring
+                India's destinations, cultures and experiences.
+            </p>
 
-            <button type="submit">Create Account</button>
-        </form>
+            <div class="signup-highlights">
 
-        <p style="margin-top: 18px;">Already have an account? <a href="login.html">Login</a></p>
-    </div>
+                <div class="signup-highlight">
+                    <span>🗺️</span>
+                    <div>
+                        <strong>Explore India</strong>
+                        <small>Discover destinations across the country.</small>
+                    </div>
+                </div>
 
-    <script src="https://cloudflare.com"></script>
-    <script src="tripeasy.js"></script>
+                <div class="signup-highlight">
+                    <span>✈️</span>
+                    <div>
+                        <strong>Plan Your Journey</strong>
+                        <small>Explore flights, hotels, trains and buses.</small>
+                    </div>
+                </div>
+
+                <div class="signup-highlight">
+                    <span>🌄</span>
+                    <div>
+                        <strong>Find New Experiences</strong>
+                        <small>Discover places worth remembering.</small>
+                    </div>
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- Registration Form -->
+        <section class="signup-form-section">
+
+            <div class="signup-form-card">
+
+                <div class="auth-form-heading">
+                    <span class="section-label">START YOUR JOURNEY</span>
+
+                    <h2>Create Your Account</h2>
+
+                    <p>
+                        Fill in your details to join TripEasy.
+                    </p>
+                </div>
+
+                <form id="signupForm" class="auth-form" novalidate>
+
+                    <!-- Full Name -->
+                    <div class="form-group">
+                        <label for="signupName">Full Name</label>
+
+                        <input
+                            type="text"
+                            id="signupName"
+                            name="name"
+                            placeholder="Enter your full name"
+                            autocomplete="name"
+                            required
+                        >
+
+                        <small class="field-error" id="signupNameError"></small>
+                    </div>
+
+                    <!-- Email -->
+                    <div class="form-group">
+                        <label for="signupEmail">Email Address</label>
+
+                        <input
+                            type="email"
+                            id="signupEmail"
+                            name="email"
+                            placeholder="Enter your email address"
+                            autocomplete="email"
+                            required
+                        >
+
+                        <small class="field-error" id="signupEmailError"></small>
+                    </div>
+
+                    <!-- Mobile Number -->
+                    <div class="form-group">
+                        <label for="signupPhone">Mobile Number</label>
+
+                        <div class="phone-input-wrapper">
+                            <span class="country-code">+91</span>
+
+                            <input
+                                type="tel"
+                                id="signupPhone"
+                                name="phone"
+                                placeholder="Enter 10-digit mobile number"
+                                inputmode="numeric"
+                                maxlength="10"
+                                autocomplete="tel-national"
+                                required
+                            >
+                        </div>
+
+                        <small class="field-error" id="signupPhoneError"></small>
+                    </div>
+
+                    <!-- Password -->
+                    <div class="form-group">
+                        <label for="signupPassword">Create Password</label>
+
+                        <div class="password-wrapper">
+                            <input
+                                type="password"
+                                id="signupPassword"
+                                name="password"
+                                placeholder="Create a password"
+                                autocomplete="new-password"
+                                required
+                            >
+
+                            <button
+                                type="button"
+                                class="password-toggle"
+                                id="toggleSignupPassword"
+                                aria-label="Show password"
+                            >
+                                Show
+                            </button>
+                        </div>
+
+                        <small class="password-hint">
+                            Use at least 8 characters with a letter and a number.
+                        </small>
+
+                        <small class="field-error" id="signupPasswordError"></small>
+                    </div>
+
+                    <!-- Confirm Password -->
+                    <div class="form-group">
+                        <label for="confirmPassword">Confirm Password</label>
+
+                        <div class="password-wrapper">
+                            <input
+                                type="password"
+                                id="confirmPassword"
+                                name="confirmPassword"
+                                placeholder="Enter your password again"
+                                autocomplete="new-password"
+                                required
+                            >
+
+                            <button
+                                type="button"
+                                class="password-toggle"
+                                id="toggleConfirmPassword"
+                                aria-label="Show password"
+                            >
+                                Show
+                            </button>
+                        </div>
+
+                        <small class="field-error" id="confirmPasswordError"></small>
+                    </div>
+
+                    <!-- Terms -->
+                    <div class="terms-option">
+
+                        <label>
+                            <input
+                                type="checkbox"
+                                id="acceptTerms"
+                                name="terms"
+                                required
+                            >
+
+                            <span>
+                                I agree to the
+                                <a href="terms.html">Terms and Conditions</a>
+                                and
+                                <a href="privacy.html">Privacy Policy</a>.
+                            </span>
+                        </label>
+
+                        <small class="field-error" id="termsError"></small>
+
+                    </div>
+
+                    <!-- Submit -->
+                    <button type="submit" class="auth-submit-button">
+                        Create My Account
+                    </button>
+
+                    <p class="auth-message" id="signupMessage" aria-live="polite"></p>
+
+                </form>
+
+                <!-- Login Link -->
+                <div class="auth-switch">
+                    <p>
+                        Already have an account?
+                        <a href="login.html">Login Here</a>
+                    </p>
+                </div>
+
+                <a href="index.html" class="auth-explore-link">
+                    ← Explore TripEasy without an account
+                </a>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer class="auth-footer">
+        <p>
+            © <span id="currentYear"></span> TripEasy.
+            All rights reserved.
+        </p>
+    </footer>
+
 </body>
 </html>

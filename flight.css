@@ -1,0 +1,574 @@
+
+/* =====================================
+   TRIPEASY - FLIGHT PAGE DESIGN
+   Indian Aviation Theme
+===================================== */
+
+/* Main flight page */
+.flight-page {
+    background: #f3f8fc;
+    color: #172b45;
+    overflow: hidden;
+}
+
+/* =====================================
+   FLIGHT HERO
+===================================== */
+
+.flight-hero {
+    min-height: 510px;
+    display: flex;
+    align-items: center;
+    padding: 75px 8%;
+    position: relative;
+
+    background:
+        linear-gradient(
+            90deg,
+            rgba(7, 29, 57, 0.93),
+            rgba(10, 50, 88, 0.72),
+            rgba(10, 50, 88, 0.15)
+        ),
+        url("https://images.unsplash.com/photo-1474302770737-173ee21bab63?auto=format&fit=crop&w=1800&q=90");
+
+    background-position: center;
+    background-size: cover;
+}
+
+.flight-hero-content {
+    max-width: 700px;
+    color: #ffffff;
+}
+
+.flight-tag {
+    display: inline-block;
+    color: #ffd28a;
+    border: 1px solid rgba(255, 255, 255, 0.5);
+    padding: 9px 17px;
+    border-radius: 30px;
+    letter-spacing: 2px;
+    font-size: 12px;
+    font-weight: 700;
+    margin-bottom: 23px;
+}
+
+.flight-hero h1 {
+    font-size: clamp(36px, 5vw, 60px);
+    line-height: 1.15;
+    margin-bottom: 22px;
+    font-weight: 800;
+}
+
+.flight-hero-content > p {
+    max-width: 570px;
+    color: #e3edf7;
+    font-size: 17px;
+    line-height: 1.8;
+}
+
+.flight-hero-highlights {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-top: 30px;
+}
+
+.flight-hero-highlights span {
+    background: rgba(255, 255, 255, 0.14);
+    border: 1px solid rgba(255, 255, 255, 0.28);
+    border-radius: 25px;
+    padding: 11px 15px;
+    font-size: 13px;
+}
+
+/* =====================================
+   FLIGHT SEARCH
+===================================== */
+
+.flight-search-section {
+    max-width: 1150px;
+    width: 90%;
+    margin: -45px auto 70px;
+    position: relative;
+    z-index: 2;
+    background: #ffffff;
+    padding: 38px;
+    border-radius: 18px;
+    box-shadow: 0 15px 45px rgba(18, 48, 78, 0.12);
+}
+
+.flight-search-heading {
+    margin-bottom: 28px;
+}
+
+.flight-search-heading > span,
+.flight-section-heading > span {
+    color: #e77d21;
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+.flight-search-heading h2 {
+    color: #102a43;
+    font-size: 30px;
+    margin: 10px 0;
+}
+
+.flight-search-heading p {
+    color: #697b8d;
+    line-height: 1.6;
+}
+
+.flight-form-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 16px;
+}
+
+.flight-input-group {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.flight-input-group label {
+    color: #263c52;
+    font-size: 14px;
+    font-weight: 700;
+}
+
+.flight-input-group input,
+.flight-input-group select {
+    width: 100%;
+    min-height: 52px;
+    padding: 12px;
+    border: 1px solid #d8e2ec;
+    border-radius: 9px;
+    background: #f8fbfe;
+    color: #172b45;
+    font-size: 14px;
+    outline: none;
+}
+
+.flight-input-group input:focus,
+.flight-input-group select:focus {
+    border-color: #1675bd;
+    box-shadow: 0 0 0 3px rgba(22, 117, 189, 0.1);
+}
+
+.flight-search-btn {
+    margin-top: 25px;
+    padding: 15px 32px;
+    border: none;
+    border-radius: 8px;
+    background: linear-gradient(135deg, #1769aa, #103b70);
+    color: #ffffff;
+    font-size: 16px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.flight-search-btn:hover {
+    background: #e77d21;
+    transform: translateY(-3px);
+}
+
+.flight-demo-note {
+    margin-top: 18px;
+    font-size: 12px;
+    color: #778899;
+    line-height: 1.6;
+}
+
+/* =====================================
+   COMMON SECTION HEADING
+===================================== */
+
+.flight-section {
+    padding: 45px 8% 75px;
+}
+
+.flight-section-heading {
+    text-align: center;
+    max-width: 700px;
+    margin: 0 auto 40px;
+}
+
+.flight-section-heading h2 {
+    color: #102a43;
+    font-size: clamp(26px, 4vw, 36px);
+    margin: 12px 0;
+}
+
+.flight-section-heading p {
+    color: #718096;
+    font-size: 15px;
+    line-height: 1.7;
+}
+
+/* =====================================
+   POPULAR FLIGHT ROUTES
+===================================== */
+
+.flight-route-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 23px;
+}
+
+.flight-route-card {
+    background: #ffffff;
+    border: 1px solid #e4edf5;
+    border-radius: 15px;
+    padding: 27px;
+    transition: 0.3s;
+    box-shadow: 0 5px 18px rgba(20, 50, 80, 0.04);
+}
+
+.flight-route-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 14px 30px rgba(20, 50, 80, 0.12);
+    border-color: #7ab7e3;
+}
+
+.route-icon {
+    width: 55px;
+    height: 55px;
+    display: grid;
+    place-items: center;
+    background: #e8f4fd;
+    border-radius: 12px;
+    font-size: 26px;
+    margin-bottom: 20px;
+}
+
+.flight-route-card h3 {
+    color: #102a43;
+    font-size: 19px;
+    margin-bottom: 10px;
+}
+
+.flight-route-card p {
+    color: #728096;
+    font-size: 14px;
+    line-height: 1.6;
+    min-height: 45px;
+}
+
+.flight-route-card > span {
+    display: inline-block;
+    margin-top: 20px;
+    color: #1769aa;
+    font-size: 13px;
+    font-weight: 700;
+}
+
+/* =====================================
+   AIRPORT SECTION
+===================================== */
+
+.flight-airport-section {
+    background: #eaf3fa;
+    padding: 75px 8%;
+}
+
+.airport-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+}
+
+.airport-card {
+    padding: 28px;
+    background: #ffffff;
+    border-radius: 14px;
+    border-bottom: 4px solid #1769aa;
+    transition: 0.3s;
+}
+
+.airport-card:hover {
+    transform: translateY(-5px);
+    border-bottom-color: #e77d21;
+}
+
+.airport-card > span {
+    font-size: 30px;
+    display: inline-block;
+    margin-bottom: 15px;
+}
+
+.airport-card h3 {
+    color: #102a43;
+    font-size: 17px;
+    line-height: 1.5;
+    margin-bottom: 10px;
+}
+
+.airport-card p {
+    color: #687c90;
+    font-size: 14px;
+    margin-bottom: 13px;
+}
+
+.airport-card small {
+    color: #1769aa;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+/* =====================================
+   AVIATION INFRASTRUCTURE
+===================================== */
+
+.aviation-info-section {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 55px;
+    padding: 85px 8%;
+    background: #ffffff;
+}
+
+.aviation-info-content > span {
+    color: #e77d21;
+    font-size: 12px;
+    letter-spacing: 2px;
+    font-weight: 800;
+}
+
+.aviation-info-content h2 {
+    color: #102a43;
+    font-size: clamp(28px, 4vw, 40px);
+    line-height: 1.25;
+    margin: 18px 0;
+}
+
+.aviation-info-content > p {
+    color: #718096;
+    line-height: 1.9;
+    font-size: 15px;
+}
+
+.aviation-features {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+    margin-top: 30px;
+}
+
+.aviation-features div {
+    padding: 15px;
+    background: #f0f6fb;
+    border-radius: 10px;
+}
+
+.aviation-features strong {
+    color: #1769aa;
+    font-size: 16px;
+}
+
+.aviation-features p {
+    color: #718096;
+    font-size: 12px;
+    line-height: 1.5;
+    margin-top: 8px;
+}
+
+.aviation-image {
+    height: 390px;
+    border-radius: 18px;
+    overflow: hidden;
+}
+
+.aviation-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* =====================================
+   FLIGHT TRAVEL TIPS
+===================================== */
+
+.flight-tips-section {
+    background: #f3f8fc;
+    padding: 75px 8%;
+}
+
+.flight-tips-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.flight-tips-grid article {
+    background: #ffffff;
+    padding: 25px;
+    border-radius: 13px;
+    border: 1px solid #e5edf5;
+    transition: 0.3s;
+}
+
+.flight-tips-grid article:hover {
+    transform: translateY(-5px);
+}
+
+.flight-tips-grid article > span {
+    font-size: 32px;
+    display: inline-block;
+    margin-bottom: 17px;
+}
+
+.flight-tips-grid h3 {
+    color: #102a43;
+    font-size: 17px;
+    margin-bottom: 12px;
+}
+
+.flight-tips-grid p {
+    color: #718096;
+    font-size: 13px;
+    line-height: 1.7;
+}
+
+/* =====================================
+   FINAL CTA
+===================================== */
+
+.flight-cta {
+    margin: 0;
+    padding: 75px 8%;
+    text-align: center;
+    color: #ffffff;
+
+    background:
+        linear-gradient(120deg, #0d3159, #1769aa);
+}
+
+.flight-cta h2 {
+    font-size: clamp(27px, 4vw, 38px);
+    margin-bottom: 15px;
+}
+
+.flight-cta p {
+    color: #dceaf7;
+    line-height: 1.7;
+    margin-bottom: 27px;
+}
+
+.flight-cta-btn {
+    display: inline-block;
+    padding: 14px 25px;
+    border-radius: 7px;
+    background: #f08a24;
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: 700;
+    transition: 0.3s;
+}
+
+.flight-cta-btn:hover {
+    background: #ffffff;
+    color: #103b70;
+    transform: translateY(-3px);
+}
+
+/* =====================================
+   RESPONSIVE DESIGN
+===================================== */
+
+@media (max-width: 1000px) {
+
+    .flight-form-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .flight-route-grid,
+    .airport-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .flight-tips-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .aviation-info-section {
+        gap: 30px;
+    }
+
+}
+
+@media (max-width: 700px) {
+
+    .flight-hero {
+        min-height: 440px;
+        padding: 55px 6%;
+    }
+
+    .flight-hero h1 {
+        font-size: 37px;
+    }
+
+    .flight-hero-content > p {
+        font-size: 14px;
+    }
+
+    .flight-hero-highlights {
+        gap: 9px;
+    }
+
+    .flight-hero-highlights span {
+        font-size: 11px;
+        padding: 9px 11px;
+    }
+
+    .flight-search-section {
+        width: 92%;
+        padding: 25px 18px;
+        margin-top: -30px;
+    }
+
+    .flight-search-heading h2 {
+        font-size: 25px;
+    }
+
+    .flight-form-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .flight-search-btn {
+        width: 100%;
+    }
+
+    .flight-section,
+    .flight-airport-section,
+    .flight-tips-section {
+        padding: 55px 6%;
+    }
+
+    .flight-route-grid,
+    .airport-grid,
+    .flight-tips-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .aviation-info-section {
+        grid-template-columns: 1fr;
+        padding: 60px 6%;
+    }
+
+    .aviation-image {
+        height: 270px;
+    }
+
+    .aviation-features {
+        grid-template-columns: 1fr;
+    }
+
+    .flight-cta {
+        padding: 55px 6%;
+    }
+
+}

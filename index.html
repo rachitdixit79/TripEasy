@@ -1,18 +1,43 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <title>TripEasy - Book Flights, Hotels, Buses and Trains</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<meta name="description" content="Explore and plan your journey with TripEasy. Discover flights, hotels, buses and trains for your next trip.">
+    <title>TripEasy | Explore Incredible India</title>
 
-<meta name="keywords" content="TripEasy, travel booking, flight booking, hotel booking, bus booking, train booking">
+    <meta name="description"
+        content="Explore all 28 Indian states and 8 Union Territories with TripEasy. Discover destinations, holidays, hotels and travel experiences across India.">
+
+    <meta name="keywords"
+        content="India tourism, Indian travel, Indian states, holiday packages, hotels, flights, trains, buses">
+
+    <link rel="canonical" href="https://tripeasy.online/">
+
     <link rel="stylesheet" href="tripeasy.css">
+
+    <script src="destinations.js" defer></script>
+    <script src="tripeasy.js" defer></script>
 </head>
+
 <body>
 
+    <!-- ANNOUNCEMENT BAR -->
+    <div class="announcement-bar">
+        🇮🇳 Discover India | 28 States | 8 Union Territories
+        <span>Explore More, Travel Better!</span>
+    </div>
+
+    <!-- NAVIGATION -->
     <header class="navbar">
-        <a href="index.html" class="logo">✈️ TripEasy</a>
-        <nav>
+
+        <a href="index.html" class="logo">
+            <span class="logo-icon">✈</span>
+            Trip<span>Easy</span>
+        </a>
+
+        <nav id="mainNav">
+            <a href="index.html" class="active">Home</a>
             <a href="flight.html">Flights</a>
             <a href="hotel.html">Hotels</a>
             <a href="trains.html">Trains</a>
@@ -20,102 +45,724 @@
             <a href="holidays.html">Holidays</a>
             <a href="offers.html">Offers</a>
         </nav>
+
         <div class="account-links">
             <a href="login.html" class="login-btn">Login</a>
             <a href="signup.html" class="signup-btn">Sign Up</a>
         </div>
+
+        <button class="menu-toggle" id="menuToggle"
+            aria-label="Toggle navigation">
+            ☰
+        </button>
+
     </header>
 
-    <section class="hero">
-        <div class="hero-content">
-            <h1>Explore India & Beyond with Ease</h1>
-            <p>Compare flights, hotels, trains, and holiday packages all in one place.</p>
+
+    <main>
+
+        <!-- HERO SECTION -->
+        <section class="hero">
+
+            <div class="hero-overlay"></div>
+
+            <div class="hero-content">
+
+                <span class="hero-tag">
+                    ✨ Welcome to Incredible India
+                </span>
+
+                <h1>
+                    Explore India.<br>
+                    <span>Experience Everything.</span>
+                </h1>
+
+                <p>
+                    From the Himalayas to the Indian Ocean,
+                    discover beautiful destinations, rich cultures,
+                    unforgettable journeys and incredible experiences.
+                </p>
+
+                <a href="#explore-states" class="primary-btn">
+                    Explore India →
+                </a>
+
+            </div>
+
+        </section>
+
+
+        <!-- TRAVEL SEARCH -->
+        <section class="search-section">
+
+            <div class="search-heading">
+                <span>PLAN YOUR JOURNEY</span>
+                <h2>Where would you like to go?</h2>
+                <p>Choose your travel service and start exploring India.</p>
+            </div>
+
+            <div class="travel-tabs">
+
+                <button class="travel-tab active"
+                    data-type="flight">✈ Flights</button>
+
+                <button class="travel-tab"
+                    data-type="hotel">🏨 Hotels</button>
+
+                <button class="travel-tab"
+                    data-type="train">🚆 Trains</button>
+
+                <button class="travel-tab"
+                    data-type="bus">🚌 Buses</button>
+
+            </div>
+
+            <form id="homeSearchForm" class="search-panel">
+
+                <div class="search-field">
+
+                    <label for="from">FROM</label>
+
+                    <input type="text" id="from"
+                        placeholder="Departure city"
+                        required>
+
+                </div>
+
+                <div class="search-field">
+
+                    <label for="to">TO</label>
+
+                    <input type="text" id="to"
+                        placeholder="Destination city"
+                        required>
+
+                </div>
+
+                <div class="search-field">
+
+                    <label for="departure">DEPARTURE</label>
+
+                    <input type="date" id="departure" required>
+
+                </div>
+
+                <div class="search-field">
+
+                    <label for="travellers">TRAVELLERS</label>
+
+                    <select id="travellers">
+
+                        <option value="1">1 Traveller</option>
+                        <option value="2">2 Travellers</option>
+                        <option value="3">3 Travellers</option>
+                        <option value="4">4 Travellers</option>
+                        <option value="5">5 Travellers</option>
+                        <option value="6">6 Travellers</option>
+
+                    </select>
+
+                </div>
+
+                <button type="submit" class="search-btn">
+                    Search →
+                </button>
+
+            </form>
+
+        </section>
+
+
+        <!-- INDIA STATISTICS -->
+        <section class="stats-section">
+
+            <div class="stat-card">
+                <h2>28</h2>
+                <p>Indian States</p>
+            </div>
+
+            <div class="stat-card">
+                <h2>8</h2>
+                <p>Union Territories</p>
+            </div>
+
+            <div class="stat-card">
+                <h2>100+</h2>
+                <p>Travel Experiences</p>
+            </div>
+
+            <div class="stat-card">
+                <h2>1</h2>
+                <p>Incredible India</p>
+            </div>
+
+        </section>
+
+
+        <!-- POPULAR DESTINATIONS -->
+        <section class="section destinations-section">
+
+            <div class="section-heading">
+
+                <span>DISCOVER INDIA</span>
+
+                <h2>Popular Indian Destinations</h2>
+
+                <p>
+                    Discover India's most beautiful places
+                    and plan your next adventure.
+                </p>
+
+            </div>
+
+            <div class="destination-grid">
+
+                <article class="destination-card">
+
+                    <img src="https://images.unsplash.com/photo-1512343879784-a960bf40e7f2"
+                        alt="Goa beach">
+
+                    <div class="destination-content">
+
+                        <span>BEACH PARADISE</span>
+                        <h3>Goa</h3>
+                        <p>Beaches, nightlife and coastal beauty.</p>
+
+                        <a href="holidays.html?state=Goa">
+                            Explore Goa →
+                        </a>
+
+                    </div>
+
+                </article>
+
+
+                <article class="destination-card">
+
+                    <img src="https://images.unsplash.com/photo-1599661046827-dacff0c0f09a"
+                        alt="Rajasthan heritage palace">
+
+                    <div class="destination-content">
+
+                        <span>ROYAL HERITAGE</span>
+                        <h3>Rajasthan</h3>
+                        <p>Palaces, forts and desert adventures.</p>
+
+                        <a href="holidays.html?state=Rajasthan">
+                            Explore Rajasthan →
+                        </a>
+
+                    </div>
+
+                </article>
+
+
+                <article class="destination-card">
+
+                    <img src="https://images.unsplash.com/photo-1602216056096-3b40cc0c9944"
+                        alt="Kerala backwaters">
+
+                    <div class="destination-content">
+
+                        <span>GOD'S OWN COUNTRY</span>
+                        <h3>Kerala</h3>
+                        <p>Backwaters, greenery and peaceful stays.</p>
+
+                        <a href="holidays.html?state=Kerala">
+                            Explore Kerala →
+                        </a>
+
+                    </div>
+
+                </article>
+
+
+                <article class="destination-card">
+
+                    <img src="https://images.unsplash.com/photo-1595815771614-ade9d652a65b"
+                        alt="Kashmir mountain landscape">
+
+                    <div class="destination-content">
+
+                        <span>PARADISE ON EARTH</span>
+                        <h3>Kashmir</h3>
+                        <p>Mountains, valleys and scenic landscapes.</p>
+
+                        <a href="holidays.html?state=Jammu and Kashmir">
+                            Explore Kashmir →
+                        </a>
+
+                    </div>
+
+                </article>
+
+
+                <article class="destination-card">
+
+                    <img src="https://images.unsplash.com/photo-1506461883276-594a12b11cf3"
+                        alt="Himachal mountain scenery">
+
+                    <div class="destination-content">
+
+                        <span>MOUNTAIN ESCAPE</span>
+                        <h3>Himachal Pradesh</h3>
+                        <p>Snow peaks, hill stations and adventure.</p>
+
+                        <a href="holidays.html?state=Himachal Pradesh">
+                            Explore Himachal →
+                        </a>
+
+                    </div>
+
+                </article>
+
+
+                <article class="destination-card">
+
+                    <img src="https://images.unsplash.com/photo-1567157577867-05ccb1388e66"
+                        alt="Taj Mahal in Agra">
+
+                    <div class="destination-content">
+
+                        <span>HISTORICAL INDIA</span>
+                        <h3>Uttar Pradesh</h3>
+                        <p>Monuments, temples and cultural heritage.</p>
+
+                        <a href="holidays.html?state=Uttar Pradesh">
+                            Explore Uttar Pradesh →
+                        </a>
+
+                    </div>
+
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- ALL STATES AND UNION TERRITORIES -->
+        <section class="section states-section" id="explore-states">
+
+            <div class="section-heading">
+
+                <span>ONE COUNTRY, MANY EXPERIENCES</span>
+
+                <h2>Explore All of India</h2>
+
+                <p>
+                    Select a state or Union Territory
+                    to discover its destinations and culture.
+                </p>
+
+            </div>
+
+            <div class="state-search">
+
+                <input type="search"
+                    id="stateSearch"
+                    placeholder="Search state or Union Territory...">
+
+            </div>
+
+            <h3 class="subheading">28 States of India</h3>
+
+            <div class="states-grid" id="statesGrid">
+
+                <!-- Generated using destinations.js -->
+
+            </div>
+
+            <h3 class="subheading">8 Union Territories</h3>
+
+            <div class="states-grid" id="territoriesGrid">
+
+                <!-- Generated using destinations.js -->
+
+            </div>
+
+        </section>
+
+
+        <!-- TRAVEL EXPERIENCES -->
+        <section class="section experiences-section">
+
+            <div class="section-heading">
+
+                <span>TRAVEL YOUR WAY</span>
+
+                <h2>Discover Different Experiences</h2>
+
+                <p>India offers something special for every traveller.</p>
+
+            </div>
+
+            <div class="experience-grid">
+
+                <a href="holidays.html?category=Adventure"
+                    class="experience-card adventure">
+
+                    <span>🏔️</span>
+                    <h3>Adventure</h3>
+                    <p>Mountains, trekking and outdoor activities.</p>
+
+                </a>
+
+                <a href="holidays.html?category=Heritage"
+                    class="experience-card heritage">
+
+                    <span>🏰</span>
+                    <h3>Heritage</h3>
+                    <p>Discover India's monuments and history.</p>
+
+                </a>
+
+                <a href="holidays.html?category=Spiritual"
+                    class="experience-card spiritual">
+
+                    <span>🛕</span>
+                    <h3>Spiritual</h3>
+                    <p>Explore temples and sacred destinations.</p>
+
+                </a>
+
+                <a href="holidays.html?category=Nature"
+                    class="experience-card nature">
+
+                    <span>🌿</span>
+                    <h3>Nature</h3>
+                    <p>Forests, waterfalls and natural beauty.</p>
+
+                </a>
+
+            </div>
+
+        </section>
+
+
+        <!-- INDIAN INFRASTRUCTURE -->
+        <section class="section infrastructure-section">
+
+            <div class="section-heading">
+
+                <span>CONNECTED INDIA</span>
+
+                <h2>Explore India's Travel Infrastructure</h2>
+
+                <p>
+                    Discover the networks connecting
+                    India's cities and destinations.
+                </p>
+
+            </div>
+
+            <div class="infrastructure-grid">
+
+                <a href="flight.html" class="infrastructure-card">
+
+                    <div class="infrastructure-icon">✈️</div>
+
+                    <h3>Indian Aviation</h3>
+
+                    <p>
+                        Discover domestic air travel,
+                        airports and popular flight routes.
+                    </p>
+
+                    <span>Explore Flights →</span>
+
+                </a>
+
+
+                <a href="trains.html" class="infrastructure-card">
+
+                    <div class="infrastructure-icon">🚆</div>
+
+                    <h3>Indian Railways</h3>
+
+                    <p>
+                        Explore railway journeys,
+                        major stations and train travel.
+                    </p>
+
+                    <span>Explore Trains →</span>
+
+                </a>
+
+
+                <a href="buses.html" class="infrastructure-card">
+
+                    <div class="infrastructure-icon">🚌</div>
+
+                    <h3>Indian Highways</h3>
+
+                    <p>
+                        Discover road journeys,
+                        intercity buses and highways.
+                    </p>
+
+                    <span>Explore Buses →</span>
+
+                </a>
+
+
+                <a href="hotel.html" class="infrastructure-card">
+
+                    <div class="infrastructure-icon">🏨</div>
+
+                    <h3>Indian Hospitality</h3>
+
+                    <p>
+                        Find accommodation ideas
+                        across India's destinations.
+                    </p>
+
+                    <span>Explore Hotels →</span>
+
+                </a>
+
+            </div>
+
+        </section>
+
+
+        <!-- HOLIDAY PACKAGES -->
+        <section class="section packages-section">
+
+            <div class="section-heading">
+
+                <span>PLAN YOUR NEXT HOLIDAY</span>
+
+                <h2>Popular Indian Holiday Packages</h2>
+
+                <p>
+                    Explore sample travel packages
+                    for memorable Indian holidays.
+                </p>
+
+            </div>
+
+            <div class="package-grid">
+
+                <article class="package-card">
+
+                    <img src="https://images.unsplash.com/photo-1512343879784-a960bf40e7f2"
+                        alt="Goa holiday">
+
+                    <div class="package-content">
+
+                        <span>BEACH HOLIDAY</span>
+
+                        <h3>Goa Beach Escape</h3>
+
+                        <p>3 Nights / 4 Days</p>
+
+                        <h4>Sample price: ₹7,999</h4>
+
+                        <a href="booking.html?type=Holiday&package=Goa+Beach+Escape&price=7999"
+                            class="package-btn">
+                            View Package
+                        </a>
+
+                    </div>
+
+                </article>
+
+
+                <article class="package-card">
+
+                    <img src="https://images.unsplash.com/photo-1599661046827-dacff0c0f09a"
+                        alt="Rajasthan holiday">
+
+                    <div class="package-content">
+
+                        <span>ROYAL HOLIDAY</span>
+
+                        <h3>Royal Rajasthan Tour</h3>
+
+                        <p>4 Nights / 5 Days</p>
+
+                        <h4>Sample price: ₹11,999</h4>
+
+                        <a href="booking.html?type=Holiday&package=Royal+Rajasthan+Tour&price=11999"
+                            class="package-btn">
+                            View Package
+                        </a>
+
+                    </div>
+
+                </article>
+
+
+                <article class="package-card">
+
+                    <img src="https://images.unsplash.com/photo-1602216056096-3b40cc0c9944"
+                        alt="Kerala holiday">
+
+                    <div class="package-content">
+
+                        <span>NATURE HOLIDAY</span>
+
+                        <h3>Kerala Nature Retreat</h3>
+
+                        <p>4 Nights / 5 Days</p>
+
+                        <h4>Sample price: ₹12,499</h4>
+
+                        <a href="booking.html?type=Holiday&package=Kerala+Nature+Retreat&price=12499"
+                            class="package-btn">
+                            View Package
+                        </a>
+
+                    </div>
+
+                </article>
+
+            </div>
+
+            <p class="demo-note">
+                Note: All package prices are illustrative demo prices,
+                not live travel quotations.
+            </p>
+
+        </section>
+
+
+        <!-- WHY TRIPEASY -->
+        <section class="section why-section">
+
+            <div class="section-heading">
+
+                <span>YOUR TRAVEL COMPANION</span>
+
+                <h2>Why Explore India With TripEasy?</h2>
+
+            </div>
+
+            <div class="why-grid">
+
+                <div class="why-card">
+                    <span>🗺️</span>
+                    <h3>Explore More</h3>
+                    <p>Discover destinations across India.</p>
+                </div>
+
+                <div class="why-card">
+                    <span>📍</span>
+                    <h3>Destination Information</h3>
+                    <p>Learn about cities, culture and attractions.</p>
+                </div>
+
+                <div class="why-card">
+                    <span>🚆</span>
+                    <h3>Travel Choices</h3>
+                    <p>Explore different ways to travel.</p>
+                </div>
+
+                <div class="why-card">
+                    <span>💻</span>
+                    <h3>Easy Planning</h3>
+                    <p>Plan your journey through one website.</p>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- CALL TO ACTION -->
+        <section class="india-banner">
+
+            <div class="india-banner-content">
+
+                <span>YOUR INDIA JOURNEY STARTS HERE</span>
+
+                <h2>India Is Waiting to Be Explored.</h2>
+
+                <p>
+                    Discover new places, experience different cultures
+                    and create unforgettable memories.
+                </p>
+
+                <a href="#explore-states" class="primary-btn">
+                    Start Exploring →
+                </a>
+
+            </div>
+
+        </section>
+
+
+    </main>
+
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+
+        <div class="footer-grid">
+
+            <div class="footer-about">
+
+                <a href="index.html" class="footer-logo">
+                    ✈ TripEasy
+                </a>
+
+                <p>
+                    Your gateway to discovering India's
+                    destinations, cultures and travel experiences.
+                </p>
+
+            </div>
+
+
+            <div>
+
+                <h3>Explore</h3>
+
+                <a href="holidays.html">Indian Holidays</a>
+                <a href="#explore-states">Indian States</a>
+                <a href="offers.html">Travel Offers</a>
+
+            </div>
+
+
+            <div>
+
+                <h3>Travel Services</h3>
+
+                <a href="flight.html">Flights</a>
+                <a href="hotel.html">Hotels</a>
+                <a href="trains.html">Trains</a>
+                <a href="buses.html">Buses</a>
+
+            </div>
+
+
+            <div>
+
+                <h3>Account</h3>
+
+                <a href="login.html">Login</a>
+                <a href="signup.html">Sign Up</a>
+                <a href="booking.html">My Booking</a>
+
+            </div>
+
         </div>
 
-        <form class="search-panel" id="homeSearchForm">
-            <div class="search-field">
-                <label for="from">From</label>
-                <input type="text" id="from" placeholder="Bhopal (BHO)" required>
-            </div>
-            <div class="search-field">
-                <label for="to">To</label>
-                <input type="text" id="to" placeholder="Delhi (DEL)" required>
-            </div>
-            <div class="search-field">
-                <label for="departure">Departure</label>
-                <input type="date" id="departure" required>
-            </div>
-            <div class="search-field">
-                <label for="travellers">Travellers</label>
-                <select id="travellers">
-                    <option value="1 Traveller">1 Traveller</option>
-                    <option value="2 Travellers">2 Travellers</option>
-                    <option value="3 Travellers">3 Travellers</option>
-                    <option value="4+ Travellers">4+ Travellers</option>
-                </select>
-            </div>
-            <button type="submit">Search</button>
-        </form>
-    </section>
+        <div class="footer-bottom">
 
-    <section class="destinations">
-        <h2>Popular Destinations</h2>
-        <div class="destination-grid">
-            <div class="destination-card goa">
-                <div>
-                    <h3>Goa</h3>
-                    <p>Sun-kissed beaches & vibrant nightlife.</p>
-                    <a href="holidays.html">Explore Goa →</a>
-                </div>
-            </div>
-            <div class="destination-card jaipur">
-                <div>
-                    <h3>Jaipur</h3>
-                    <p>Royal forts, palaces & rich heritage.</p>
-                    <a href="holidays.html">Explore Jaipur →</a>
-                </div>
-            </div>
-            <div class="destination-card manali">
-                <div>
-                    <h3>Manali</h3>
-                    <p>Snowy peaks & peaceful mountain retreats.</p>
-                    <a href="holidays.html">Explore Manali →</a>
-                </div>
-            </div>
+            <p>
+                © <span id="currentYear"></span> TripEasy.
+                Made for exploring Incredible India 🇮🇳
+            </p>
+
+            <p>Explore More. Travel Better.</p>
+
         </div>
-    </section>
 
-    <section class="offers">
-        <h2>Quick Travel Services</h2>
-        <div class="offer-grid">
-            <a href="flight.html" class="offer-card">
-                <div class="icon">✈️</div>
-                <h3>Domestic Flights</h3>
-                <p>Compare fares across major routes.</p>
-            </a>
-            <a href="hotel.html" class="offer-card">
-                <div class="icon">🏨</div>
-                <h3>Comfort Stays</h3>
-                <p>Find budget to luxury hotels.</p>
-            </a>
-            <a href="trains.html" class="offer-card">
-                <div class="icon">🚆</div>
-                <h3>Rail Journeys</h3>
-                <p>Plan sleeper and AC train trips.</p>
-            </a>
-            <a href="buses.html" class="offer-card">
-                <div class="icon">🚌</div>
-                <h3>Intercity Buses</h3>
-                <p>Overnight & budget bus travel.</p>
-            </a>
-        </div>
-    </section>
-
-    <footer>
-        <p>© 2026 TripEasy | Your journey starts here.</p>
     </footer>
 
-    <script src="https://cloudflare.com"></script>
-    <script src="tripeasy.js"></script>
 </body>
 </html>
+

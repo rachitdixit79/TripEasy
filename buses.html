@@ -1,16 +1,37 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Buses | TripEasy</title>
-    <link rel="stylesheet" href="tripeasy.css">
-</head>
-<body>
 
+    <title>Bus Booking Across India | TripEasy</title>
+
+    <meta name="description" content="Explore bus journeys across India with TripEasy. Discover popular routes, sleeper buses, Volvo services and Indian road travel destinations.">
+
+    <link rel="canonical" href="https://tripeasy.online/buses.html">
+
+    <link rel="stylesheet" href="tripeasy.css">
+    <link rel="stylesheet" href="buses.css">
+
+    <script src="destinations.js" defer></script>
+    <script src="tripeasy.js" defer></script>
+</head>
+
+<body class="bus-page">
+
+    <!-- Announcement -->
+    <div class="announcement-bar">
+        <p>Discover India by road with TripEasy | Your journey starts here!</p>
+    </div>
+
+    <!-- Navigation -->
     <header class="navbar">
-        <a href="index.html" class="logo">✈️ TripEasy</a>
-        <nav>
+
+        <a href="index.html" class="logo">TripEasy<span>.</span></a>
+
+        <nav id="mainNav">
+            <a href="index.html">Home</a>
             <a href="flight.html">Flights</a>
             <a href="hotel.html">Hotels</a>
             <a href="trains.html">Trains</a>
@@ -18,72 +39,618 @@
             <a href="holidays.html">Holidays</a>
             <a href="offers.html">Offers</a>
         </nav>
+
         <div class="account-links">
-            <a href="login.html" class="login-btn">Login</a>
+            <a href="login.html">Login</a>
             <a href="signup.html" class="signup-btn">Sign Up</a>
         </div>
+
+        <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">
+            ☰
+        </button>
+
     </header>
 
-    <section class="hero">
-        <div class="hero-content">
-            <h1>Book Your Bus Journey 🚌</h1>
-            <p>Plan comfortable trips between your favourite cities.</p>
+    <main>
+
+        <!-- Hero -->
+        <section class="bus-hero">
+
+            <div class="bus-hero-content">
+
+                <span class="eyebrow">India's Roads, Your Adventures</span>
+
+                <h1>Explore India One Road at a Time</h1>
+
+                <p>
+                    From mountain highways to coastal roads,
+                    discover India's beautiful destinations through
+                    comfortable and memorable bus journeys.
+                </p>
+
+                <a href="#bus-search" class="bus-hero-btn">
+                    Find Your Bus
+                </a>
+
+            </div>
+
+        </section>
+
+        <!-- Bus Search -->
+        <section class="bus-search-section" id="bus-search">
+
+            <div class="bus-search-box">
+
+                <h2>Find Your Bus Journey</h2>
+
+                <p>Enter your journey details to explore available demo routes.</p>
+
+                <form id="busSearchForm"
+                      class="bus-search-form"
+                      action="booking.html"
+                      method="GET">
+
+                    <input type="hidden" name="type" value="Bus">
+
+                    <div class="bus-field">
+
+                        <label for="busFrom">From</label>
+
+                        <input
+                            type="text"
+                            id="busFrom"
+                            name="from"
+                            placeholder="Departure city"
+                            required
+                        >
+
+                    </div>
+
+                    <div class="bus-field">
+
+                        <label for="busTo">To</label>
+
+                        <input
+                            type="text"
+                            id="busTo"
+                            name="to"
+                            placeholder="Destination city"
+                            required
+                        >
+
+                    </div>
+
+                    <div class="bus-field">
+
+                        <label for="busDate">Journey Date</label>
+
+                        <input
+                            type="date"
+                            id="busDate"
+                            name="date"
+                            required
+                        >
+
+                    </div>
+
+                    <div class="bus-field">
+
+                        <label for="busTravellers">Passengers</label>
+
+                        <select id="busTravellers" name="travellers" required>
+                            <option value="1">1 Passenger</option>
+                            <option value="2">2 Passengers</option>
+                            <option value="3">3 Passengers</option>
+                            <option value="4">4 Passengers</option>
+                            <option value="5">5 Passengers</option>
+                            <option value="6">6 Passengers</option>
+                        </select>
+
+                    </div>
+
+                    <button type="submit" class="bus-search-btn">
+                        Search Buses
+                    </button>
+
+                </form>
+
+                <p class="demo-note">
+                    Note: Bus routes and services shown on this website are
+                    demonstration content, not live ticket availability.
+                </p>
+
+            </div>
+
+        </section>
+
+        <!-- Bus Types -->
+        <section class="bus-section">
+
+            <div class="bus-section-heading">
+
+                <span>Choose Your Comfort</span>
+
+                <h2>Types of Buses in India</h2>
+
+                <p>
+                    Select a travel experience that suits your journey,
+                    comfort and budget.
+                </p>
+
+            </div>
+
+            <div class="bus-type-grid">
+
+                <article class="bus-type-card">
+
+                    <div class="bus-icon">🚌</div>
+
+                    <h3>AC Seater Bus</h3>
+
+                    <p>
+                        A comfortable option for daytime journeys
+                        with air-conditioned seating.
+                    </p>
+
+                </article>
+
+                <article class="bus-type-card">
+
+                    <div class="bus-icon">🛏️</div>
+
+                    <h3>AC Sleeper Bus</h3>
+
+                    <p>
+                        Relax during overnight journeys with
+                        sleeping berths and air conditioning.
+                    </p>
+
+                </article>
+
+                <article class="bus-type-card">
+
+                    <div class="bus-icon">✨</div>
+
+                    <h3>Volvo Multi-Axle</h3>
+
+                    <p>
+                        Premium bus travel designed for comfort
+                        on longer intercity routes.
+                    </p>
+
+                </article>
+
+                <article class="bus-type-card">
+
+                    <div class="bus-icon">🌿</div>
+
+                    <h3>Non-AC Bus</h3>
+
+                    <p>
+                        An economical option for selected
+                        short and medium-distance journeys.
+                    </p>
+
+                </article>
+
+            </div>
+
+        </section>
+
+        <!-- Popular Routes -->
+        <section class="bus-section bus-routes-section">
+
+            <div class="bus-section-heading">
+
+                <span>Travel Across India</span>
+
+                <h2>Popular Bus Routes</h2>
+
+                <p>
+                    Explore some well-known intercity road connections
+                    across different regions of India.
+                </p>
+
+            </div>
+
+            <div class="bus-route-grid">
+
+                <article class="bus-route-card">
+
+                    <span class="route-number">01</span>
+
+                    <h3>Indore to Bhopal</h3>
+
+                    <p>Madhya Pradesh</p>
+
+                    <div class="route-details">
+                        <span>Central India</span>
+                        <span>Intercity Route</span>
+                    </div>
+
+                </article>
+
+                <article class="bus-route-card">
+
+                    <span class="route-number">02</span>
+
+                    <h3>Delhi to Jaipur</h3>
+
+                    <p>Delhi to Rajasthan</p>
+
+                    <div class="route-details">
+                        <span>North India</span>
+                        <span>Highway Journey</span>
+                    </div>
+
+                </article>
+
+                <article class="bus-route-card">
+
+                    <span class="route-number">03</span>
+
+                    <h3>Mumbai to Pune</h3>
+
+                    <p>Maharashtra</p>
+
+                    <div class="route-details">
+                        <span>Western India</span>
+                        <span>Expressway Route</span>
+                    </div>
+
+                </article>
+
+                <article class="bus-route-card">
+
+                    <span class="route-number">04</span>
+
+                    <h3>Bengaluru to Chennai</h3>
+
+                    <p>Karnataka to Tamil Nadu</p>
+
+                    <div class="route-details">
+                        <span>South India</span>
+                        <span>Interstate Route</span>
+                    </div>
+
+                </article>
+
+                <article class="bus-route-card">
+
+                    <span class="route-number">05</span>
+
+                    <h3>Ahmedabad to Udaipur</h3>
+
+                    <p>Gujarat to Rajasthan</p>
+
+                    <div class="route-details">
+                        <span>Western India</span>
+                        <span>Scenic Route</span>
+                    </div>
+
+                </article>
+
+                <article class="bus-route-card">
+
+                    <span class="route-number">06</span>
+
+                    <h3>Hyderabad to Vijayawada</h3>
+
+                    <p>Telangana to Andhra Pradesh</p>
+
+                    <div class="route-details">
+                        <span>South India</span>
+                        <span>Highway Journey</span>
+                    </div>
+
+                </article>
+
+            </div>
+
+        </section>
+
+        <!-- State Transport -->
+        <section class="bus-section">
+
+            <div class="bus-section-heading">
+
+                <span>Public Transport Network</span>
+
+                <h2>State Road Transport Services</h2>
+
+                <p>
+                    India's state transport corporations connect
+                    cities, towns and rural destinations.
+                </p>
+
+            </div>
+
+            <div class="transport-grid">
+
+                <article class="transport-card">
+
+                    <h3>MPSTC / MP Road Transport</h3>
+
+                    <p>
+                        Explore public and private bus connections
+                        serving destinations across Madhya Pradesh.
+                    </p>
+
+                </article>
+
+                <article class="transport-card">
+
+                    <h3>MSRTC</h3>
+
+                    <p>
+                        Maharashtra State Road Transport Corporation
+                        connects many cities and towns in Maharashtra.
+                    </p>
+
+                </article>
+
+                <article class="transport-card">
+
+                    <h3>RSRTC</h3>
+
+                    <p>
+                        Rajasthan State Road Transport Corporation
+                        provides road connections across Rajasthan.
+                    </p>
+
+                </article>
+
+                <article class="transport-card">
+
+                    <h3>KSRTC</h3>
+
+                    <p>
+                        Karnataka State Road Transport Corporation
+                        serves many destinations in Karnataka.
+                    </p>
+
+                </article>
+
+            </div>
+
+            <p class="bus-disclaimer">
+                Transport corporation names are provided for general
+                information. Check official operator websites for
+                current services and ticket booking.
+            </p>
+
+        </section>
+
+        <!-- Indian Highways -->
+        <section class="bus-highway-section">
+
+            <div class="bus-highway-image"></div>
+
+            <div class="bus-highway-content">
+
+                <span>India's Growing Infrastructure</span>
+
+                <h2>Discover India's Highway Network</h2>
+
+                <p>
+                    India's road network connects major metropolitan
+                    cities, industrial centres, tourist destinations
+                    and remote regions.
+                </p>
+
+                <p>
+                    From modern expressways to scenic mountain roads,
+                    road travel offers a different way to experience
+                    the diversity of India.
+                </p>
+
+                <ul>
+                    <li>National Highway network</li>
+                    <li>Modern expressways</li>
+                    <li>Interstate bus connectivity</li>
+                    <li>Regional tourism road routes</li>
+                </ul>
+
+            </div>
+
+        </section>
+
+        <!-- Scenic Journeys -->
+        <section class="bus-section">
+
+            <div class="bus-section-heading">
+
+                <span>Enjoy the Journey</span>
+
+                <h2>Beautiful Road Trips Across India</h2>
+
+                <p>
+                    Some journeys are memorable not just because
+                    of the destination, but because of the road itself.
+                </p>
+
+            </div>
+
+            <div class="bus-scenic-grid">
+
+                <article class="bus-scenic-card">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=900&q=85"
+                        alt="Mountain landscape in India"
+                        loading="lazy"
+                    >
+
+                    <div class="bus-scenic-content">
+
+                        <h3>Himalayan Road Journeys</h3>
+
+                        <p>
+                            Discover mountain landscapes and beautiful
+                            valleys in Himachal Pradesh and Uttarakhand.
+                        </p>
+
+                    </div>
+
+                </article>
+
+                <article class="bus-scenic-card">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1477587458883-47145ed94245?auto=format&fit=crop&w=900&q=85"
+                        alt="Traditional architecture in Rajasthan"
+                        loading="lazy"
+                    >
+
+                    <div class="bus-scenic-content">
+
+                        <h3>Rajasthan Heritage Routes</h3>
+
+                        <p>
+                            Experience historic cities, forts and
+                            desert landscapes across Rajasthan.
+                        </p>
+
+                    </div>
+
+                </article>
+
+                <article class="bus-scenic-card">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1602216056096-3b40cc0c9944?auto=format&fit=crop&w=900&q=85"
+                        alt="Kerala green landscape"
+                        loading="lazy"
+                    >
+
+                    <div class="bus-scenic-content">
+
+                        <h3>Kerala Coastal Journeys</h3>
+
+                        <p>
+                            Enjoy green landscapes, coastal towns
+                            and beautiful destinations in Kerala.
+                        </p>
+
+                    </div>
+
+                </article>
+
+            </div>
+
+        </section>
+
+        <!-- Travel Tips -->
+        <section class="bus-section bus-tips-section">
+
+            <div class="bus-section-heading">
+
+                <span>Travel Smart</span>
+
+                <h2>Useful Bus Travel Tips</h2>
+
+            </div>
+
+            <div class="bus-tips-grid">
+
+                <article class="bus-tip">
+                    <h3>01. Book in Advance</h3>
+                    <p>
+                        Consider booking early during festivals,
+                        holidays and peak travel seasons.
+                    </p>
+                </article>
+
+                <article class="bus-tip">
+                    <h3>02. Check Boarding Points</h3>
+                    <p>
+                        Confirm the exact boarding and dropping
+                        locations before travelling.
+                    </p>
+                </article>
+
+                <article class="bus-tip">
+                    <h3>03. Carry Identification</h3>
+                    <p>
+                        Keep a valid identity document and
+                        your booking confirmation available.
+                    </p>
+                </article>
+
+                <article class="bus-tip">
+                    <h3>04. Check Luggage Rules</h3>
+                    <p>
+                        Review the operator's baggage policy
+                        before packing for your journey.
+                    </p>
+                </article>
+
+            </div>
+
+        </section>
+
+        <!-- CTA -->
+        <section class="bus-cta">
+
+            <h2>Your Next Road Adventure Starts Here</h2>
+
+            <p>
+                Explore Indian destinations and discover
+                memorable journeys with TripEasy.
+            </p>
+
+            <a href="#bus-search">Plan Your Bus Journey</a>
+
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+
+        <div class="footer-content">
+
+            <div class="footer-brand">
+
+                <a href="index.html" class="logo">TripEasy<span>.</span></a>
+
+                <p>
+                    Explore India, discover destinations and
+                    make every journey memorable.
+                </p>
+
+            </div>
+
+            <div class="footer-links">
+
+                <h3>Travel</h3>
+
+                <a href="flight.html">Flights</a>
+                <a href="hotel.html">Hotels</a>
+                <a href="trains.html">Trains</a>
+                <a href="buses.html">Buses</a>
+
+            </div>
+
+            <div class="footer-links">
+
+                <h3>Explore</h3>
+
+                <a href="holidays.html">Holidays</a>
+                <a href="offers.html">Offers</a>
+                <a href="login.html">Login</a>
+                <a href="signup.html">Sign Up</a>
+
+            </div>
+
         </div>
 
-        <form class="search-panel" action="booking.html" method="GET">
-            <input type="hidden" name="type" value="Bus">
-            <div class="search-field">
-                <label for="busFrom">Leaving from</label>
-                <input type="text" id="busFrom" name="from" placeholder="Bhopal" required>
-            </div>
-            <div class="search-field">
-                <label for="busTo">Going to</label>
-                <input type="text" id="busTo" name="to" placeholder="Indore" required>
-            </div>
-            <div class="search-field">
-                <label for="busDate">Travel date</label>
-                <input type="date" id="busDate" name="date" required>
-            </div>
-            <div class="search-field">
-                <label for="busPassengers">Passengers</label>
-                <select id="busPassengers" name="passengers">
-                    <option value="1 Passenger">1 Passenger</option>
-                    <option value="2 Passengers">2 Passengers</option>
-                    <option value="3 Passengers">3 Passengers</option>
-                    <option value="4+ Passengers">4+ Passengers</option>
-                </select>
-            </div>
-            <button type="submit">Search Buses</button>
-        </form>
-    </section>
-
-    <section class="info-section">
-        <h2>Why travel by bus?</h2>
-        <div class="info-grid">
-            <div class="info-card">
-                <div class="icon">💸</div>
-                <h3>Budget friendly</h3>
-                <p>Explore journeys that fit your budget.</p>
-            </div>
-            <div class="info-card">
-                <div class="icon">🌙</div>
-                <h3>Overnight trips</h3>
-                <p>Plan longer journeys around your schedule.</p>
-            </div>
-            <div class="info-card">
-                <div class="icon">📍</div>
-                <h3>More destinations</h3>
-                <p>Discover places along popular routes.</p>
-            </div>
+        <div class="footer-bottom">
+            <p>© <span id="currentYear"></span> TripEasy. All rights reserved.</p>
+            <p>Made for exploring Incredible India.</p>
         </div>
-        <p class="demo-note">This is a demo page. Live bus operators and seat availability are not connected.</p>
-    </section>
 
-    <footer>
-        <p>© 2026 TripEasy | Travel with ease.</p>
     </footer>
 
-    <script src="https://cloudflare.com"></script>
-    <script src="tripeasy.js"></script>
 </body>
 </html>

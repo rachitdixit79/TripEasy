@@ -1,0 +1,530 @@
+
+/* =========================================
+   TRIPEASY - INDIAN BUS TRAVEL PAGE
+   File: buses.css
+========================================= */
+
+.bus-page {
+    background: #fbf8f1;
+    color: #27382e;
+}
+
+/* Hero section */
+.bus-hero {
+    min-height: 490px;
+    padding: 85px 7%;
+    display: flex;
+    align-items: center;
+    background:
+        linear-gradient(90deg, rgba(25, 48, 32, 0.93), rgba(25, 48, 32, 0.35)),
+        url("https://images.unsplash.com/photo-1544620347-c4fd4a3d5957?auto=format&fit=crop&w=1800&q=85")
+        center/cover no-repeat;
+    color: #fff;
+}
+
+.bus-hero-content {
+    max-width: 720px;
+}
+
+.bus-hero .eyebrow {
+    color: #ffc36b;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    font-weight: 700;
+    margin-bottom: 18px;
+}
+
+.bus-hero h1 {
+    font-size: clamp(2.5rem, 5vw, 4.4rem);
+    line-height: 1.12;
+    margin-bottom: 20px;
+}
+
+.bus-hero p {
+    max-width: 600px;
+    line-height: 1.8;
+    font-size: 1.08rem;
+    color: #f0eee7;
+    margin-bottom: 28px;
+}
+
+.bus-hero-btn {
+    display: inline-block;
+    padding: 14px 27px;
+    background: #e87527;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 7px;
+    font-weight: 700;
+    transition: 0.3s;
+}
+
+.bus-hero-btn:hover {
+    background: #c85b18;
+    transform: translateY(-3px);
+}
+
+/* Search section */
+.bus-search-section {
+    padding: 0 7%;
+    margin-top: -55px;
+    position: relative;
+    z-index: 2;
+}
+
+.bus-search-box {
+    background: #fff;
+    padding: 30px;
+    border-radius: 15px;
+    border-top: 5px solid #e87527;
+    box-shadow: 0 15px 40px rgba(40, 55, 35, 0.13);
+}
+
+.bus-search-box h2 {
+    color: #24543a;
+    font-size: 1.7rem;
+    margin-bottom: 8px;
+}
+
+.bus-search-box > p {
+    color: #718073;
+    line-height: 1.6;
+    margin-bottom: 23px;
+}
+
+.bus-search-form {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr) auto;
+    gap: 14px;
+    align-items: end;
+}
+
+.bus-field {
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+}
+
+.bus-field label {
+    font-weight: 700;
+    color: #354a39;
+    font-size: 0.9rem;
+}
+
+.bus-field input,
+.bus-field select {
+    width: 100%;
+    padding: 14px;
+    border: 1px solid #dce3d9;
+    border-radius: 8px;
+    background: #fcfdfb;
+    color: #26392e;
+    font: inherit;
+    outline: none;
+}
+
+.bus-field input:focus,
+.bus-field select:focus {
+    border-color: #328252;
+    box-shadow: 0 0 0 3px rgba(50, 130, 82, 0.12);
+}
+
+.bus-search-btn {
+    padding: 15px 24px;
+    border: none;
+    border-radius: 8px;
+    background: #e87527;
+    color: #fff;
+    font-weight: 700;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.bus-search-btn:hover {
+    background: #c85b18;
+    transform: translateY(-2px);
+}
+
+.demo-note {
+    font-size: 0.82rem;
+    color: #8b7562 !important;
+    margin-top: 18px;
+    margin-bottom: 0 !important;
+}
+
+/* Common sections */
+.bus-section {
+    padding: 75px 7%;
+}
+
+.bus-section-heading {
+    text-align: center;
+    max-width: 720px;
+    margin: 0 auto 40px;
+}
+
+.bus-section-heading span {
+    color: #e87527;
+    text-transform: uppercase;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    font-size: 0.85rem;
+}
+
+.bus-section-heading h2 {
+    color: #24543a;
+    font-size: clamp(1.8rem, 3vw, 2.6rem);
+    margin: 12px 0;
+}
+
+.bus-section-heading p {
+    color: #718073;
+    line-height: 1.7;
+}
+
+/* Bus types */
+.bus-type-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 22px;
+}
+
+.bus-type-card {
+    padding: 27px 23px;
+    background: #fff;
+    border: 1px solid #e8e8df;
+    border-radius: 13px;
+    transition: 0.3s;
+}
+
+.bus-type-card:hover {
+    transform: translateY(-7px);
+    border-color: #e87527;
+    box-shadow: 0 12px 28px rgba(40, 55, 35, 0.09);
+}
+
+.bus-icon {
+    width: 60px;
+    height: 60px;
+    display: grid;
+    place-items: center;
+    border-radius: 12px;
+    background: #fff0e3;
+    font-size: 1.9rem;
+    margin-bottom: 18px;
+}
+
+.bus-type-card h3 {
+    color: #24543a;
+    margin-bottom: 12px;
+    font-size: 1.2rem;
+}
+
+.bus-type-card p {
+    color: #718073;
+    line-height: 1.7;
+    font-size: 0.94rem;
+}
+
+/* Popular bus routes */
+.bus-routes-section {
+    background: #edf2e9;
+}
+
+.bus-route-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.bus-route-card {
+    position: relative;
+    padding: 27px;
+    background: #fff;
+    border-radius: 12px;
+    border-bottom: 4px solid #e87527;
+    box-shadow: 0 6px 22px rgba(40, 55, 35, 0.05);
+    transition: 0.3s;
+}
+
+.bus-route-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 28px rgba(40, 55, 35, 0.1);
+}
+
+.route-number {
+    display: inline-block;
+    color: #e87527;
+    font-size: 0.85rem;
+    font-weight: 800;
+    letter-spacing: 1px;
+    margin-bottom: 15px;
+}
+
+.bus-route-card h3 {
+    color: #24543a;
+    font-size: 1.2rem;
+    margin-bottom: 9px;
+}
+
+.bus-route-card > p {
+    color: #718073;
+    margin-bottom: 20px;
+}
+
+.route-details {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    flex-wrap: wrap;
+    padding-top: 15px;
+    border-top: 1px solid #edf0eb;
+}
+
+.route-details span {
+    color: #56705c;
+    font-size: 0.82rem;
+    font-weight: 600;
+}
+
+/* State transport services */
+.transport-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.transport-card {
+    padding: 26px;
+    background: #fff;
+    border-radius: 12px;
+    border-left: 5px solid #328252;
+    box-shadow: 0 5px 18px rgba(40, 55, 35, 0.05);
+}
+
+.transport-card h3 {
+    color: #24543a;
+    margin-bottom: 12px;
+}
+
+.transport-card p {
+    color: #718073;
+    line-height: 1.75;
+}
+
+.bus-disclaimer {
+    margin-top: 24px;
+    color: #857565;
+    font-size: 0.88rem;
+    line-height: 1.7;
+}
+
+/* Highway feature */
+.bus-highway-section {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 45px;
+    align-items: center;
+    padding: 75px 7%;
+    background: #f0eadc;
+}
+
+.bus-highway-image {
+    min-height: 380px;
+    border-radius: 16px;
+    background:
+        url("https://images.unsplash.com/photo-1519501025264-65ba15a82390?auto=format&fit=crop&w=1200&q=85")
+        center/cover no-repeat;
+}
+
+.bus-highway-content > span {
+    color: #e87527;
+    text-transform: uppercase;
+    letter-spacing: 1.4px;
+    font-size: 0.85rem;
+    font-weight: 700;
+}
+
+.bus-highway-content h2 {
+    color: #24543a;
+    font-size: 2.3rem;
+    margin: 15px 0;
+}
+
+.bus-highway-content p {
+    color: #718073;
+    line-height: 1.8;
+    margin-bottom: 15px;
+}
+
+.bus-highway-content ul {
+    padding-left: 22px;
+    color: #425b47;
+    line-height: 2;
+}
+
+/* Scenic journeys */
+.bus-scenic-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 23px;
+}
+
+.bus-scenic-card {
+    background: #fff;
+    border-radius: 13px;
+    overflow: hidden;
+    box-shadow: 0 7px 25px rgba(40, 55, 35, 0.08);
+    transition: 0.3s;
+}
+
+.bus-scenic-card:hover {
+    transform: translateY(-5px);
+}
+
+.bus-scenic-card img {
+    width: 100%;
+    height: 225px;
+    display: block;
+    object-fit: cover;
+}
+
+.bus-scenic-content {
+    padding: 23px;
+}
+
+.bus-scenic-content h3 {
+    color: #24543a;
+    margin-bottom: 11px;
+}
+
+.bus-scenic-content p {
+    color: #718073;
+    line-height: 1.7;
+}
+
+/* Travel tips */
+.bus-tips-section {
+    background: #edf2e9;
+}
+
+.bus-tips-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 18px;
+}
+
+.bus-tip {
+    background: #fff;
+    padding: 25px;
+    border-radius: 11px;
+    border-left: 4px solid #e87527;
+}
+
+.bus-tip h3 {
+    color: #24543a;
+    margin-bottom: 10px;
+}
+
+.bus-tip p {
+    color: #718073;
+    line-height: 1.7;
+}
+
+/* Call to action */
+.bus-cta {
+    margin: 30px 7% 75px;
+    padding: 55px 30px;
+    text-align: center;
+    background: linear-gradient(120deg, #24543a, #173c2a);
+    border-radius: 16px;
+    color: #fff;
+}
+
+.bus-cta h2 {
+    font-size: 2rem;
+    margin-bottom: 14px;
+}
+
+.bus-cta p {
+    color: #e1e9df;
+    line-height: 1.7;
+    margin-bottom: 23px;
+}
+
+.bus-cta a {
+    display: inline-block;
+    padding: 14px 26px;
+    background: #e87527;
+    color: #fff;
+    text-decoration: none;
+    font-weight: 700;
+    border-radius: 7px;
+    transition: 0.3s;
+}
+
+.bus-cta a:hover {
+    background: #c85b18;
+}
+
+/* Responsive layout */
+@media (max-width: 1050px) {
+    .bus-search-form {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .bus-type-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .bus-route-grid,
+    .bus-scenic-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 700px) {
+    .bus-hero {
+        min-height: 390px;
+        padding: 65px 6%;
+    }
+
+    .bus-search-section {
+        padding: 0 5%;
+    }
+
+    .bus-search-box {
+        padding: 22px;
+    }
+
+    .bus-search-form,
+    .bus-type-grid,
+    .bus-route-grid,
+    .transport-grid,
+    .bus-scenic-grid,
+    .bus-tips-grid,
+    .bus-highway-section {
+        grid-template-columns: 1fr;
+    }
+
+    .bus-section {
+        padding: 55px 6%;
+    }
+
+    .bus-highway-section {
+        padding: 55px 6%;
+    }
+
+    .bus-highway-content h2 {
+        font-size: 1.8rem;
+    }
+
+    .bus-cta {
+        margin: 15px 5% 55px;
+        padding: 40px 20px;
+    }
+
+    .bus-cta h2 {
+        font-size: 1.6rem;
+    }
+}

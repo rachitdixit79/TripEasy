@@ -1,0 +1,584 @@
+
+/* =========================================
+   TRIPEASY - INDIAN HOLIDAYS PAGE
+   File: holidays.css
+========================================= */
+
+.holiday-page {
+    background: #fffaf2;
+    color: #293b32;
+}
+
+/* HERO SECTION */
+.holiday-hero {
+    min-height: 530px;
+    padding: 90px 7%;
+    display: flex;
+    align-items: center;
+    background:
+        linear-gradient(90deg, rgba(45, 39, 26, 0.88), rgba(45, 39, 26, 0.25)),
+        url("https://images.unsplash.com/photo-1524492412937-b28074a5d7da?auto=format&fit=crop&w=1800&q=85")
+        center/cover no-repeat;
+    color: #fff;
+}
+
+.holiday-hero-content {
+    max-width: 760px;
+}
+
+.holiday-eyebrow {
+    display: inline-block;
+    color: #ffd08a;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    margin-bottom: 20px;
+}
+
+.holiday-hero h1 {
+    font-size: clamp(2.7rem, 5.5vw, 4.8rem);
+    line-height: 1.12;
+    margin-bottom: 22px;
+}
+
+.holiday-hero p {
+    max-width: 620px;
+    font-size: 1.08rem;
+    line-height: 1.85;
+    color: #f4eee3;
+    margin-bottom: 30px;
+}
+
+.holiday-hero-btn {
+    display: inline-block;
+    padding: 15px 28px;
+    background: #e87927;
+    color: #fff;
+    text-decoration: none;
+    font-weight: 700;
+    border-radius: 7px;
+    transition: 0.3s;
+}
+
+.holiday-hero-btn:hover {
+    background: #bd5718;
+    transform: translateY(-3px);
+}
+
+/* INTRODUCTION */
+.holiday-intro {
+    padding: 75px 7%;
+    display: grid;
+    grid-template-columns: 1.2fr 1fr;
+    gap: 50px;
+    align-items: center;
+    background: #fff;
+}
+
+.holiday-intro-content > span {
+    color: #d66b25;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+}
+
+.holiday-intro-content h2 {
+    color: #24543a;
+    font-size: 2.3rem;
+    line-height: 1.3;
+    margin: 15px 0;
+}
+
+.holiday-intro-content p {
+    color: #718073;
+    line-height: 1.9;
+    margin-bottom: 13px;
+}
+
+.holiday-stats {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 17px;
+}
+
+.holiday-stat {
+    padding: 27px 20px;
+    text-align: center;
+    background: #f7f1e5;
+    border-radius: 12px;
+    border-bottom: 4px solid #e87927;
+}
+
+.holiday-stat strong {
+    display: block;
+    font-size: 2.3rem;
+    color: #24543a;
+    margin-bottom: 8px;
+}
+
+.holiday-stat span {
+    color: #777c6d;
+    font-size: 0.9rem;
+    font-weight: 600;
+}
+
+/* COMMON SECTION */
+.holiday-section {
+    padding: 75px 7%;
+}
+
+.holiday-section-heading {
+    max-width: 760px;
+    text-align: center;
+    margin: 0 auto 42px;
+}
+
+.holiday-section-heading span {
+    color: #d66b25;
+    font-size: 0.85rem;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    font-weight: 700;
+}
+
+.holiday-section-heading h2 {
+    color: #24543a;
+    font-size: clamp(1.8rem, 3vw, 2.6rem);
+    margin: 13px 0;
+}
+
+.holiday-section-heading p {
+    color: #718073;
+    line-height: 1.8;
+}
+
+/* REGIONAL CARDS */
+.region-grid {
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    gap: 18px;
+}
+
+.region-card {
+    min-height: 300px;
+    position: relative;
+    display: flex;
+    align-items: end;
+    overflow: hidden;
+    text-decoration: none;
+    color: #fff;
+    border-radius: 13px;
+    background-size: cover;
+    background-position: center;
+    transition: 0.3s;
+}
+
+.region-card:nth-child(1),
+.region-card:nth-child(2) {
+    grid-column: span 3;
+}
+
+.region-card:nth-child(3),
+.region-card:nth-child(4),
+.region-card:nth-child(5) {
+    grid-column: span 2;
+}
+
+.region-card:hover {
+    transform: translateY(-5px);
+}
+
+.region-card::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        to top,
+        rgba(15, 30, 22, 0.95),
+        rgba(15, 30, 22, 0.08)
+    );
+}
+
+.north-region {
+    background-image:
+        url("https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=1000&q=85");
+}
+
+.south-region {
+    background-image:
+        url("https://images.unsplash.com/photo-1602216056096-3b40cc0c9944?auto=format&fit=crop&w=1000&q=85");
+}
+
+.east-region {
+    background-image:
+        url("https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=1000&q=85");
+}
+
+.west-region {
+    background-image:
+        url("https://images.unsplash.com/photo-1477587458883-47145ed94245?auto=format&fit=crop&w=1000&q=85");
+}
+
+.central-region {
+    background-image:
+        url("https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=1000&q=85");
+}
+
+.region-overlay {
+    position: relative;
+    z-index: 1;
+    padding: 25px;
+}
+
+.region-overlay span {
+    color: #ffd08a;
+    font-size: 0.82rem;
+    text-transform: uppercase;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.region-overlay h3 {
+    font-size: 1.65rem;
+    margin: 10px 0;
+}
+
+.region-overlay p {
+    color: #f0eee8;
+    line-height: 1.6;
+    font-size: 0.92rem;
+}
+
+/* REGIONAL DESTINATIONS */
+.regional-section {
+    background: #fff;
+}
+
+.regional-section:nth-of-type(even) {
+    background: #fffaf2;
+}
+
+.holiday-destination-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 22px;
+}
+
+.holiday-destination-card {
+    overflow: hidden;
+    background: #fff;
+    border-radius: 13px;
+    border: 1px solid #eee9df;
+    box-shadow: 0 6px 23px rgba(50, 45, 30, 0.06);
+    transition: 0.3s;
+}
+
+.holiday-destination-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 13px 30px rgba(50, 45, 30, 0.12);
+}
+
+.holiday-destination-card img {
+    width: 100%;
+    height: 205px;
+    display: block;
+    object-fit: cover;
+}
+
+.destination-content {
+    padding: 21px;
+}
+
+.destination-content > span {
+    color: #d66b25;
+    font-weight: 700;
+    font-size: 0.85rem;
+}
+
+.destination-content h3 {
+    color: #24543a;
+    font-size: 1.15rem;
+    margin: 10px 0;
+}
+
+.destination-content p {
+    color: #718073;
+    line-height: 1.7;
+    font-size: 0.9rem;
+    min-height: 75px;
+}
+
+.destination-content a {
+    display: inline-block;
+    margin-top: 15px;
+    color: #d66b25;
+    text-decoration: none;
+    font-weight: 700;
+}
+
+.destination-content a:hover {
+    color: #24543a;
+}
+
+/* ALL INDIA EXPLORER */
+.all-india-section {
+    background: #f1f3e9;
+}
+
+.holiday-search {
+    max-width: 650px;
+    margin: 0 auto 40px;
+}
+
+.holiday-search input {
+    width: 100%;
+    padding: 16px 20px;
+    border: 1px solid #d7dfd1;
+    border-radius: 9px;
+    background: #fff;
+    font-size: 1rem;
+    outline: none;
+}
+
+.holiday-search input:focus {
+    border-color: #328252;
+    box-shadow: 0 0 0 3px rgba(50, 130, 82, 0.12);
+}
+
+.holiday-subheading {
+    color: #24543a;
+    font-size: 1.5rem;
+    margin: 35px 0 22px;
+}
+
+.holiday-state-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 17px;
+}
+
+.holiday-state-card {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    padding: 19px;
+    background: #fff;
+    border: 1px solid #e5e9df;
+    border-radius: 10px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.holiday-state-card:hover {
+    transform: translateY(-4px);
+    border-color: #e87927;
+    box-shadow: 0 8px 22px rgba(40, 55, 35, 0.08);
+}
+
+.holiday-state-icon {
+    width: 43px;
+    height: 43px;
+    display: grid;
+    place-items: center;
+    flex-shrink: 0;
+    background: #fff0df;
+    border-radius: 9px;
+    font-size: 1.4rem;
+}
+
+.holiday-state-info h4 {
+    color: #24543a;
+    font-size: 0.98rem;
+    margin-bottom: 5px;
+}
+
+.holiday-state-info p {
+    color: #849084;
+    font-size: 0.8rem;
+}
+
+.holiday-search-message {
+    text-align: center;
+    color: #8a6550;
+    margin-top: 25px;
+    line-height: 1.6;
+}
+
+/* EXPERIENCE CARDS */
+.experience-section {
+    background: #fff;
+}
+
+.holiday-experience-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.holiday-experience-card {
+    padding: 28px;
+    text-align: center;
+    background: #fffaf2;
+    border: 1px solid #f0e8d8;
+    border-radius: 12px;
+    transition: 0.3s;
+}
+
+.holiday-experience-card:hover {
+    transform: translateY(-5px);
+    background: #fff3e4;
+    border-color: #e9a56d;
+}
+
+.holiday-experience-card > div {
+    font-size: 2.5rem;
+    margin-bottom: 16px;
+}
+
+.holiday-experience-card h3 {
+    color: #24543a;
+    margin-bottom: 11px;
+}
+
+.holiday-experience-card p {
+    color: #718073;
+    line-height: 1.7;
+}
+
+/* PLANNING SECTION */
+.holiday-planning {
+    padding: 75px 7%;
+    background:
+        linear-gradient(90deg, rgba(25, 61, 42, 0.94), rgba(25, 61, 42, 0.8)),
+        url("https://images.unsplash.com/photo-1470770841072-f978cf4d019e?auto=format&fit=crop&w=1800&q=85")
+        center/cover no-repeat;
+    color: #fff;
+    text-align: center;
+}
+
+.holiday-planning-content {
+    max-width: 850px;
+    margin: 0 auto;
+}
+
+.holiday-planning-content > span {
+    color: #ffd08a;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    font-weight: 700;
+}
+
+.holiday-planning h2 {
+    font-size: clamp(2rem, 4vw, 3rem);
+    margin: 17px 0;
+}
+
+.holiday-planning p {
+    color: #e2e9e1;
+    line-height: 1.8;
+    margin-bottom: 27px;
+}
+
+.holiday-planning-links {
+    display: flex;
+    justify-content: center;
+    gap: 13px;
+    flex-wrap: wrap;
+}
+
+.holiday-planning-links a {
+    padding: 13px 21px;
+    color: #fff;
+    background: #e87927;
+    text-decoration: none;
+    border-radius: 7px;
+    font-weight: 700;
+    transition: 0.3s;
+}
+
+.holiday-planning-links a:hover {
+    background: #bd5718;
+    transform: translateY(-3px);
+}
+
+/* RESPONSIVE DESIGN */
+@media (max-width: 1100px) {
+    .holiday-destination-grid,
+    .holiday-state-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .region-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .region-card:nth-child(n) {
+        grid-column: span 1;
+    }
+}
+
+@media (max-width: 800px) {
+    .holiday-intro {
+        grid-template-columns: 1fr;
+    }
+
+    .holiday-destination-grid,
+    .holiday-state-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .holiday-experience-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+    .holiday-hero {
+        min-height: 410px;
+        padding: 65px 6%;
+    }
+
+    .holiday-section,
+    .holiday-intro {
+        padding: 55px 6%;
+    }
+
+    .holiday-intro-content h2 {
+        font-size: 1.8rem;
+    }
+
+    .holiday-stats {
+        gap: 12px;
+    }
+
+    .holiday-stat {
+        padding: 20px 12px;
+    }
+
+    .holiday-stat strong {
+        font-size: 1.8rem;
+    }
+
+    .region-grid,
+    .holiday-destination-grid,
+    .holiday-state-grid,
+    .holiday-experience-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .region-card {
+        min-height: 240px;
+    }
+
+    .holiday-planning {
+        padding: 55px 6%;
+    }
+
+    .holiday-planning-links {
+        flex-direction: column;
+    }
+
+    .holiday-planning-links a {
+        width: 100%;
+    }
+}
