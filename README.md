@@ -24,6 +24,8 @@ TripEasy focuses on Indian tourism, transportation and travel experiences with a
 - Terms and Conditions
 - Privacy Policy
 - Contact page
+- Responsive website design
+- SEO fundamentals
 
 ## Technologies Used
 
@@ -37,7 +39,6 @@ TripEasy focuses on Indian tourism, transportation and travel experiences with a
 
 ```text
 TripEasy/
-│
 ├── index.html
 ├── flight.html
 ├── hotel.html
@@ -52,7 +53,6 @@ TripEasy/
 ├── terms.html
 ├── privacy.html
 ├── contact.html
-│
 ├── tripeasy.css
 ├── flight.css
 ├── hotel.css
@@ -62,11 +62,9 @@ TripEasy/
 ├── offers.css
 ├── auth.css
 ├── booking.css
-│
 ├── tripeasy.js
 ├── destinations.js
 ├── booking.js
-│
 └── README.md
 ```
 
@@ -112,4 +110,3 @@ B.Tech Graduate | Web Development Learner
 ## Project Goal
 
 To build an Indian travel platform that brings destinations, transportation and travel planning together in one convenient place.
-
