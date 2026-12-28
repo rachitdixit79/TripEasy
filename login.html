@@ -1,47 +1,179 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>TripEasy | Login</title>
-    <link rel="stylesheet" href="tripeasy.css">
-</head>
-<body>
 
-    <header class="navbar">
-        <a href="index.html" class="logo">✈️ TripEasy</a>
-        <nav>
-            <a href="flight.html">Flights</a>
-            <a href="hotel.html">Hotels</a>
-            <a href="trains.html">Trains</a>
-            <a href="buses.html">Buses</a>
-            <a href="holidays.html">Holidays</a>
-            <a href="offers.html">Offers</a>
-        </nav>
-        <div class="account-links">
-            <a href="login.html" class="login-btn">Login</a>
-            <a href="signup.html" class="signup-btn">Sign Up</a>
-        </div>
+    <title>Login | TripEasy India</title>
+    <meta name="description" content="Log in to your TripEasy account and explore travel experiences across India.">
+
+    <link rel="stylesheet" href="tripeasy.css">
+    <link rel="stylesheet" href="auth.css">
+
+    <script src="destinations.js" defer></script>
+    <script src="tripeasy.js" defer></script>
+</head>
+
+<body class="auth-page login-page">
+
+    <header class="auth-navbar">
+        <a href="index.html" class="logo">TripEasy<span>.</span></a>
+
+        <a href="index.html" class="back-home">
+            ← Back to Home
+        </a>
     </header>
 
-    <div class="login-container">
-        <h1>Welcome Back</h1>
-        <p>Log in to manage your TripEasy bookings.</p>
+    <main class="auth-main">
 
-        <form id="loginForm">
-            <label for="loginEmail">Email Address</label>
-            <input type="email" id="loginEmail" placeholder="Enter your email" required>
+        <!-- Left Travel Panel -->
+        <section class="auth-visual login-visual">
 
-            <label for="loginPassword">Password</label>
-            <input type="password" id="loginPassword" placeholder="Enter your password" required>
+            <div class="auth-visual-overlay"></div>
 
-            <button type="submit">Login</button>
-        </form>
+            <div class="auth-visual-content">
 
-        <p style="margin-top: 18px;">Don't have an account? <a href="signup.html">Sign Up</a></p>
-    </div>
+                <span class="auth-tag">WELCOME TO TRIPEASY</span>
 
-    <script src="https://cloudflare.com"></script>
-    <script src="tripeasy.js"></script>
+                <h1>Your Next<br>Adventure<br>Begins Here.</h1>
+
+                <p>
+                    Discover beautiful destinations, experience
+                    Indian culture and make every journey memorable.
+                </p>
+
+                <div class="auth-travel-note">
+                    <span>✦</span>
+                    <div>
+                        <strong>Explore Incredible India</strong>
+                        <small>28 States · 8 Union Territories</small>
+                    </div>
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- Login Form -->
+        <section class="auth-form-section">
+
+            <div class="auth-form-wrapper">
+
+                <div class="auth-form-heading">
+                    <span class="section-label">YOUR JOURNEY CONTINUES</span>
+
+                    <h2>Welcome Back!</h2>
+
+                    <p>
+                        Enter your details to access your TripEasy account.
+                    </p>
+                </div>
+
+                <form id="loginForm" class="auth-form" novalidate>
+
+                    <!-- Email -->
+                    <div class="form-group">
+                        <label for="loginEmail">Email Address</label>
+
+                        <input
+                            type="email"
+                            id="loginEmail"
+                            name="email"
+                            placeholder="Enter your email address"
+                            autocomplete="email"
+                            required
+                        >
+
+                        <small class="field-error" id="loginEmailError"></small>
+                    </div>
+
+                    <!-- Password -->
+                    <div class="form-group">
+                        <label for="loginPassword">Password</label>
+
+                        <div class="password-wrapper">
+                            <input
+                                type="password"
+                                id="loginPassword"
+                                name="password"
+                                placeholder="Enter your password"
+                                autocomplete="current-password"
+                                required
+                            >
+
+                            <button
+                                type="button"
+                                class="password-toggle"
+                                id="toggleLoginPassword"
+                                aria-label="Show password"
+                            >
+                                Show
+                            </button>
+                        </div>
+
+                        <small class="field-error" id="loginPasswordError"></small>
+                    </div>
+
+                    <!-- Remember and Forgot -->
+                    <div class="auth-options">
+
+                        <label class="remember-option">
+                            <input
+                                type="checkbox"
+                                id="rememberMe"
+                                name="remember"
+                            >
+                            <span>Remember me</span>
+                        </label>
+
+                        <a href="forgot-password.html" class="forgot-link">
+                            Forgot Password?
+                        </a>
+
+                    </div>
+
+                    <!-- Login Button -->
+                    <button type="submit" class="auth-submit-button">
+                        Login to TripEasy
+                    </button>
+
+                    <p class="auth-message" id="loginMessage" aria-live="polite"></p>
+
+                </form>
+
+                <!-- Registration Link -->
+                <div class="auth-switch">
+                    <p>
+                        Don't have an account?
+                        <a href="signup.html">Create Account</a>
+                    </p>
+                </div>
+
+                <div class="auth-divider">
+                    <span>YOUR TRAVEL COMPANION</span>
+                </div>
+
+                <p class="auth-bottom-note">
+                    Plan your journeys and discover the beauty of India with TripEasy.
+                </p>
+
+                <a href="index.html" class="auth-explore-link">
+                    Continue exploring without logging in →
+                </a>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer class="auth-footer">
+        <p>
+            © <span id="currentYear"></span> TripEasy.
+            All rights reserved.
+        </p>
+    </footer>
+
 </body>
 </html>

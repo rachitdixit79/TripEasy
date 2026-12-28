@@ -1,16 +1,40 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Trains | TripEasy</title>
+
+    <title>Explore Indian Railways & Train Journeys | TripEasy</title>
+
+    <meta name="description"
+        content="Explore Indian railway routes, railway stations, Vande Bharat trains and memorable train journeys across India with TripEasy.">
+
+    <link rel="canonical" href="https://tripeasy.online/trains.html">
+
     <link rel="stylesheet" href="tripeasy.css">
+    <link rel="stylesheet" href="trains.css">
+
+    <script src="destinations.js" defer></script>
+    <script src="tripeasy.js" defer></script>
 </head>
+
 <body>
 
+    <!-- Announcement -->
+    <div class="announcement-bar">
+        Explore India by Rail | Every Journey Has a Story
+    </div>
+
+    <!-- Navigation -->
     <header class="navbar">
-        <a href="index.html" class="logo">✈️ TripEasy</a>
-        <nav>
+
+        <a href="index.html" class="logo">
+            <span>✈</span> TripEasy
+        </a>
+
+        <nav id="mainNav">
+            <a href="index.html">Home</a>
             <a href="flight.html">Flights</a>
             <a href="hotel.html">Hotels</a>
             <a href="trains.html" class="active">Trains</a>
@@ -18,63 +42,578 @@
             <a href="holidays.html">Holidays</a>
             <a href="offers.html">Offers</a>
         </nav>
+
         <div class="account-links">
-            <a href="login.html" class="login-btn">Login</a>
+            <a href="login.html">Login</a>
             <a href="signup.html" class="signup-btn">Sign Up</a>
         </div>
+
+        <button class="menu-toggle" id="menuToggle"
+            aria-label="Open navigation menu">
+            ☰
+        </button>
+
     </header>
 
-    <section class="hero">
-        <div class="hero-content">
-            <h1>Train Journeys Made Easy 🚆</h1>
-            <p>Start planning your next rail journey.</p>
+    <main class="trains-page">
+
+        <!-- Train Hero -->
+        <section class="train-hero">
+
+            <div class="train-hero-overlay"></div>
+
+            <div class="train-hero-content">
+
+                <span class="train-tag">INCREDIBLE INDIA BY RAIL</span>
+
+                <h1>
+                    Travel Through India.<br>
+                    Discover Every Story.
+                </h1>
+
+                <p>
+                    From scenic mountain railways to modern high-speed
+                    services, explore the beauty of India by train.
+                </p>
+
+                <div class="train-hero-points">
+                    <span>🚆 Railway Journeys</span>
+                    <span>🏞 Scenic Routes</span>
+                    <span>🇮🇳 Indian Railways</span>
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- Train Search -->
+        <section class="train-search-section">
+
+            <div class="train-search-heading">
+                <span>PLAN YOUR RAIL JOURNEY</span>
+                <h2>Find Your Train Journey</h2>
+                <p>
+                    Enter your departure and destination details.
+                </p>
+            </div>
+
+            <form id="trainSearchForm" action="booking.html" method="GET">
+
+                <input type="hidden" name="type" value="Train">
+
+                <div class="train-form-grid">
+
+                    <div class="train-input-group">
+                        <label for="trainFrom">From Station / City</label>
+                        <input
+                            type="text"
+                            id="trainFrom"
+                            name="from"
+                            placeholder="e.g. Bhopal"
+                            required>
+                    </div>
+
+                    <div class="train-input-group">
+                        <label for="trainTo">To Station / City</label>
+                        <input
+                            type="text"
+                            id="trainTo"
+                            name="to"
+                            placeholder="e.g. New Delhi"
+                            required>
+                    </div>
+
+                    <div class="train-input-group">
+                        <label for="trainDate">Journey Date</label>
+                        <input
+                            type="date"
+                            id="trainDate"
+                            name="date"
+                            required>
+                    </div>
+
+                    <div class="train-input-group">
+                        <label for="trainTravellers">Passengers</label>
+                        <select id="trainTravellers" name="travellers">
+                            <option value="1">1 Passenger</option>
+                            <option value="2">2 Passengers</option>
+                            <option value="3">3 Passengers</option>
+                            <option value="4">4 Passengers</option>
+                            <option value="5">5 Passengers</option>
+                            <option value="6">6 Passengers</option>
+                        </select>
+                    </div>
+
+                </div>
+
+                <button type="submit" class="train-search-btn">
+                    Search Train Journey →
+                </button>
+
+                <p class="train-demo-note">
+                    This is a demonstration search form. Live train schedules,
+                    seat availability, fares and reservations are not connected.
+                </p>
+
+            </form>
+
+        </section>
+
+        <!-- Train Categories -->
+        <section class="train-section">
+
+            <div class="train-section-heading">
+                <span>TRAVEL YOUR WAY</span>
+                <h2>Explore Different Train Experiences</h2>
+                <p>
+                    Indian Railways offers different kinds of journeys
+                    for different travel needs.
+                </p>
+            </div>
+
+            <div class="train-type-grid">
+
+                <article class="train-type-card">
+                    <div class="train-type-icon">🚄</div>
+                    <h3>Vande Bharat Express</h3>
+                    <p>
+                        Modern semi-high-speed train services connecting
+                        several Indian cities.
+                    </p>
+                    <span>Modern Rail Travel</span>
+                </article>
+
+                <article class="train-type-card">
+                    <div class="train-type-icon">🚆</div>
+                    <h3>Express Trains</h3>
+                    <p>
+                        Connect major cities and regional destinations
+                        across the country.
+                    </p>
+                    <span>Long-Distance Travel</span>
+                </article>
+
+                <article class="train-type-card">
+                    <div class="train-type-icon">🚉</div>
+                    <h3>Passenger Trains</h3>
+                    <p>
+                        Useful services for travel between towns
+                        and nearby cities.
+                    </p>
+                    <span>Regional Connectivity</span>
+                </article>
+
+                <article class="train-type-card">
+                    <div class="train-type-icon">🏔️</div>
+                    <h3>Heritage Railways</h3>
+                    <p>
+                        Enjoy memorable railway journeys through
+                        beautiful landscapes.
+                    </p>
+                    <span>Scenic Experiences</span>
+                </article>
+
+            </div>
+
+        </section>
+
+        <!-- Popular Routes -->
+        <section class="train-routes-section">
+
+            <div class="train-section-heading">
+                <span>POPULAR RAIL CONNECTIONS</span>
+                <h2>Explore India's Railway Routes</h2>
+                <p>
+                    Discover some well-known connections between
+                    major Indian destinations.
+                </p>
+            </div>
+
+            <div class="train-route-grid">
+
+                <article class="train-route-card">
+
+                    <div class="train-route-number">01</div>
+
+                    <div>
+                        <h3>Delhi to Mumbai</h3>
+                        <p>Connect India's capital with its financial hub.</p>
+                        <span>New Delhi → Mumbai</span>
+                    </div>
+
+                </article>
+
+                <article class="train-route-card">
+
+                    <div class="train-route-number">02</div>
+
+                    <div>
+                        <h3>Bhopal to Delhi</h3>
+                        <p>Connect Madhya Pradesh with the national capital.</p>
+                        <span>Bhopal → New Delhi</span>
+                    </div>
+
+                </article>
+
+                <article class="train-route-card">
+
+                    <div class="train-route-number">03</div>
+
+                    <div>
+                        <h3>Mumbai to Pune</h3>
+                        <p>A popular railway connection in Maharashtra.</p>
+                        <span>Mumbai → Pune</span>
+                    </div>
+
+                </article>
+
+                <article class="train-route-card">
+
+                    <div class="train-route-number">04</div>
+
+                    <div>
+                        <h3>Chennai to Bengaluru</h3>
+                        <p>Travel between two important southern cities.</p>
+                        <span>Chennai → Bengaluru</span>
+                    </div>
+
+                </article>
+
+                <article class="train-route-card">
+
+                    <div class="train-route-number">05</div>
+
+                    <div>
+                        <h3>Howrah to Varanasi</h3>
+                        <p>Explore a route connecting eastern and northern India.</p>
+                        <span>Howrah → Varanasi</span>
+                    </div>
+
+                </article>
+
+                <article class="train-route-card">
+
+                    <div class="train-route-number">06</div>
+
+                    <div>
+                        <h3>Jaipur to Delhi</h3>
+                        <p>Connect Rajasthan's capital with New Delhi.</p>
+                        <span>Jaipur → New Delhi</span>
+                    </div>
+
+                </article>
+
+            </div>
+
+        </section>
+
+        <!-- Vande Bharat Feature -->
+        <section class="vande-bharat-section">
+
+            <div class="vande-bharat-image">
+                <img
+                    src="https://images.unsplash.com/photo-1474487548417-781cb71495f3?auto=format&fit=crop&w=1000&q=85"
+                    alt="Modern passenger train travelling along railway tracks">
+            </div>
+
+            <div class="vande-bharat-content">
+
+                <span>MODERN INDIAN RAILWAYS</span>
+
+                <h2>
+                    Vande Bharat Express
+                </h2>
+
+                <p>
+                    Vande Bharat Express represents a modern chapter
+                    in India's passenger rail travel. These train services
+                    are designed to provide contemporary facilities and
+                    faster connections on selected routes.
+                </p>
+
+                <div class="vande-bharat-features">
+
+                    <div>
+                        <span>🚄</span>
+                        <strong>Modern Train Design</strong>
+                    </div>
+
+                    <div>
+                        <span>💺</span>
+                        <strong>Passenger Comfort</strong>
+                    </div>
+
+                    <div>
+                        <span>📡</span>
+                        <strong>Modern Facilities</strong>
+                    </div>
+
+                    <div>
+                        <span>🇮🇳</span>
+                        <strong>Made in India Initiative</strong>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- Major Stations -->
+        <section class="train-stations-section">
+
+            <div class="train-section-heading">
+                <span>INDIAN RAILWAY NETWORK</span>
+                <h2>Important Railway Stations</h2>
+                <p>
+                    Some major railway stations that serve as
+                    important transport hubs.
+                </p>
+            </div>
+
+            <div class="train-station-grid">
+
+                <article class="train-station-card">
+                    <span>🚉</span>
+                    <h3>New Delhi Railway Station</h3>
+                    <p>New Delhi, Delhi</p>
+                    <small>Station Code: NDLS</small>
+                </article>
+
+                <article class="train-station-card">
+                    <span>🚉</span>
+                    <h3>Chhatrapati Shivaji Maharaj Terminus</h3>
+                    <p>Mumbai, Maharashtra</p>
+                    <small>Station Code: CSMT</small>
+                </article>
+
+                <article class="train-station-card">
+                    <span>🚉</span>
+                    <h3>Howrah Junction</h3>
+                    <p>Howrah, West Bengal</p>
+                    <small>Station Code: HWH</small>
+                </article>
+
+                <article class="train-station-card">
+                    <span>🚉</span>
+                    <h3>Bhopal Junction</h3>
+                    <p>Bhopal, Madhya Pradesh</p>
+                    <small>Station Code: BPL</small>
+                </article>
+
+                <article class="train-station-card">
+                    <span>🚉</span>
+                    <h3>Chennai Central</h3>
+                    <p>Chennai, Tamil Nadu</p>
+                    <small>Station Code: MAS</small>
+                </article>
+
+                <article class="train-station-card">
+                    <span>🚉</span>
+                    <h3>Jaipur Junction</h3>
+                    <p>Jaipur, Rajasthan</p>
+                    <small>Station Code: JP</small>
+                </article>
+
+            </div>
+
+        </section>
+
+        <!-- Scenic Rail Journeys -->
+        <section class="scenic-train-section">
+
+            <div class="train-section-heading">
+                <span>JOURNEYS TO REMEMBER</span>
+                <h2>Beautiful Railway Experiences in India</h2>
+                <p>
+                    Discover railway journeys that offer more
+                    than just transportation.
+                </p>
+            </div>
+
+            <div class="scenic-train-grid">
+
+                <article>
+                    <img
+                        src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=700&q=85"
+                        alt="Snow-covered Himalayan mountain scenery">
+                    <div>
+                        <h3>Himalayan Railway Experiences</h3>
+                        <p>Explore mountain railway heritage and landscapes.</p>
+                    </div>
+                </article>
+
+                <article>
+                    <img
+                        src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=700&q=85"
+                        alt="Green valley and beautiful natural scenery">
+                    <div>
+                        <h3>Western Ghats</h3>
+                        <p>Experience scenic green landscapes and valleys.</p>
+                    </div>
+                </article>
+
+                <article>
+                    <img
+                        src="https://images.unsplash.com/photo-1500534623283-312aade485b7?auto=format&fit=crop&w=700&q=85"
+                        alt="Beautiful countryside landscape">
+                    <div>
+                        <h3>Rural India</h3>
+                        <p>See the changing landscapes of India's countryside.</p>
+                    </div>
+                </article>
+
+            </div>
+
+        </section>
+
+        <!-- Railway Infrastructure -->
+        <section class="railway-infrastructure-section">
+
+            <div class="railway-infrastructure-content">
+
+                <span>INDIA'S RAILWAY DEVELOPMENT</span>
+
+                <h2>
+                    Building Connections Across India
+                </h2>
+
+                <p>
+                    Indian Railways plays an important role in connecting
+                    cities, towns, industrial areas and remote communities.
+                    Railway infrastructure continues to develop through
+                    station improvements, electrification, new lines and
+                    modern passenger services.
+                </p>
+
+                <div class="railway-development-grid">
+
+                    <div>
+                        <strong>Electrification</strong>
+                        <p>Expanding electric railway operations.</p>
+                    </div>
+
+                    <div>
+                        <strong>Station Development</strong>
+                        <p>Improving passenger facilities and stations.</p>
+                    </div>
+
+                    <div>
+                        <strong>Modern Services</strong>
+                        <p>Introducing contemporary train experiences.</p>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- Travel Tips -->
+        <section class="train-tips-section">
+
+            <div class="train-section-heading">
+                <span>TRAVEL SMART</span>
+                <h2>Important Train Travel Tips</h2>
+            </div>
+
+            <div class="train-tips-grid">
+
+                <article>
+                    <span>🎫</span>
+                    <h3>Check Your Ticket</h3>
+                    <p>
+                        Verify your journey details and ticket status
+                        through official railway services.
+                    </p>
+                </article>
+
+                <article>
+                    <span>🪪</span>
+                    <h3>Carry Identification</h3>
+                    <p>
+                        Carry the required identity document for your
+                        journey and ticket conditions.
+                    </p>
+                </article>
+
+                <article>
+                    <span>⏰</span>
+                    <h3>Reach the Station Early</h3>
+                    <p>
+                        Check the platform and train information
+                        before boarding.
+                    </p>
+                </article>
+
+                <article>
+                    <span>🧳</span>
+                    <h3>Manage Your Luggage</h3>
+                    <p>
+                        Keep your luggage secure and follow railway rules.
+                    </p>
+                </article>
+
+            </div>
+
+        </section>
+
+        <!-- CTA -->
+        <section class="train-cta">
+
+            <span>DISCOVER INDIA BY RAIL</span>
+
+            <h2>Let the Journey Become the Memory</h2>
+
+            <p>
+                Explore India's cities, cultures and beautiful landscapes
+                with TripEasy.
+            </p>
+
+            <a href="holidays.html">
+                Explore Destinations →
+            </a>
+
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+
+        <div class="footer-content">
+
+            <div>
+                <h2>✈ TripEasy</h2>
+                <p>
+                    Your travel companion for discovering incredible India.
+                </p>
+            </div>
+
+            <div>
+                <h3>Explore</h3>
+                <a href="flight.html">Flights</a>
+                <a href="hotel.html">Hotels</a>
+                <a href="trains.html">Trains</a>
+                <a href="buses.html">Buses</a>
+            </div>
+
+            <div>
+                <h3>TripEasy</h3>
+                <a href="holidays.html">Holidays</a>
+                <a href="offers.html">Offers</a>
+                <a href="login.html">Login</a>
+                <a href="signup.html">Sign Up</a>
+            </div>
+
         </div>
 
-        <form class="search-panel" action="booking.html" method="GET">
-            <input type="hidden" name="type" value="Train">
-            <div class="search-field">
-                <label for="trainFrom">From station or city</label>
-                <input type="text" id="trainFrom" name="from" placeholder="Bhopal" required>
-            </div>
-            <div class="search-field">
-                <label for="trainTo">To station or city</label>
-                <input type="text" id="trainTo" name="to" placeholder="Indore" required>
-            </div>
-            <div class="search-field">
-                <label for="trainDate">Journey date</label>
-                <input type="date" id="trainDate" name="date" required>
-            </div>
-            <button type="submit">Search Trains</button>
-        </form>
-    </section>
-
-    <section class="info-section">
-        <h2>Travel your way</h2>
-        <div class="info-grid">
-            <div class="info-card">
-                <div class="icon">🛏️</div>
-                <h3>Sleeper</h3>
-                <p>Explore sleeper-class travel options.</p>
-            </div>
-            <div class="info-card">
-                <div class="icon">❄️</div>
-                <h3>AC Classes</h3>
-                <p>Compare available comfort classes.</p>
-            </div>
-            <div class="info-card">
-                <div class="icon">📅</div>
-                <h3>Plan Ahead</h3>
-                <p>Choose your journey date in advance.</p>
-            </div>
+        <div class="footer-bottom">
+            <p>© <span id="currentYear"></span> TripEasy. All rights reserved.</p>
+            <p>Made for exploring Incredible India 🇮🇳</p>
         </div>
-        <p class="demo-note">Train availability and ticket booking are not connected to a live railway service on this demo website.</p>
-    </section>
 
-    <footer>
-        <p>© 2026 TripEasy | Enjoy the journey.</p>
     </footer>
 
-    <script src="https://cloudflare.com"></script>
-    <script src="tripeasy.js"></script>
 </body>
 </html>

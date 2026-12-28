@@ -3,14 +3,37 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Flights | TripEasy</title>
+
+    <title>Book Domestic Flights in India | TripEasy</title>
+
+    <meta name="description"
+        content="Explore domestic flight routes across India with TripEasy. Discover Indian airports, popular destinations and sample flight options.">
+
+    <link rel="canonical" href="https://tripeasy.online/flight.html">
+
     <link rel="stylesheet" href="tripeasy.css">
+    <link rel="stylesheet" href="flight.css">
+
+    <script src="destinations.js" defer></script>
+    <script src="tripeasy.js" defer></script>
 </head>
+
 <body>
 
+    <!-- Announcement -->
+    <div class="announcement-bar">
+        Discover India by Air | Your Journey Starts with TripEasy
+    </div>
+
+    <!-- Navigation -->
     <header class="navbar">
-        <a href="index.html" class="logo">✈️ TripEasy</a>
-        <nav>
+
+        <a href="index.html" class="logo">
+            <span>✈</span> TripEasy
+        </a>
+
+        <nav id="mainNav">
+            <a href="index.html">Home</a>
             <a href="flight.html" class="active">Flights</a>
             <a href="hotel.html">Hotels</a>
             <a href="trains.html">Trains</a>
@@ -18,71 +41,387 @@
             <a href="holidays.html">Holidays</a>
             <a href="offers.html">Offers</a>
         </nav>
+
         <div class="account-links">
-            <a href="login.html" class="login-btn">Login</a>
+            <a href="login.html">Login</a>
             <a href="signup.html" class="signup-btn">Sign Up</a>
         </div>
+
+        <button class="menu-toggle" id="menuToggle"
+            aria-label="Open navigation menu">
+            ☰
+        </button>
+
     </header>
 
-    <section class="hero">
-        <div class="hero-content">
-            <h1>Find Your Perfect Flight ✈️</h1>
-            <p>Compare your travel options and plan your next journey.</p>
+    <main class="flight-page">
+
+        <!-- Flight Hero -->
+        <section class="flight-hero">
+
+            <div class="flight-hero-content">
+
+                <span class="flight-tag">EXPLORE INDIA BY AIR</span>
+
+                <h1>
+                    Fly Across India.<br>
+                    Discover Something New.
+                </h1>
+
+                <p>
+                    From the Himalayas to the beaches of Kerala,
+                    explore India's incredible destinations by air.
+                </p>
+
+                <div class="flight-hero-highlights">
+                    <span>✈ Domestic Routes</span>
+                    <span>🏙 Major Indian Airports</span>
+                    <span>🌏 Incredible Destinations</span>
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- Flight Search -->
+        <section class="flight-search-section">
+
+            <div class="flight-search-heading">
+                <span>YOUR NEXT JOURNEY</span>
+                <h2>Search Flights</h2>
+                <p>Enter your travel details to explore flight options.</p>
+            </div>
+
+            <form id="flightSearchForm" action="booking.html" method="GET">
+
+                <input type="hidden" name="type" value="Flight">
+
+                <div class="flight-form-grid">
+
+                    <div class="flight-input-group">
+                        <label for="flightFrom">From</label>
+                        <input
+                            type="text"
+                            id="flightFrom"
+                            name="from"
+                            placeholder="e.g. Bhopal"
+                            required>
+                    </div>
+
+                    <div class="flight-input-group">
+                        <label for="flightTo">To</label>
+                        <input
+                            type="text"
+                            id="flightTo"
+                            name="to"
+                            placeholder="e.g. Delhi"
+                            required>
+                    </div>
+
+                    <div class="flight-input-group">
+                        <label for="flightDate">Departure Date</label>
+                        <input
+                            type="date"
+                            id="flightDate"
+                            name="date"
+                            required>
+                    </div>
+
+                    <div class="flight-input-group">
+                        <label for="flightTravellers">Travellers</label>
+                        <select id="flightTravellers" name="travellers">
+                            <option value="1">1 Traveller</option>
+                            <option value="2">2 Travellers</option>
+                            <option value="3">3 Travellers</option>
+                            <option value="4">4 Travellers</option>
+                            <option value="5">5 Travellers</option>
+                            <option value="6">6 Travellers</option>
+                        </select>
+                    </div>
+
+                </div>
+
+                <button type="submit" class="flight-search-btn">
+                    Search Flights →
+                </button>
+
+                <p class="flight-demo-note">
+                    Note: Flight listings and availability are demonstration
+                    content. Live flight booking is not connected yet.
+                </p>
+
+            </form>
+
+        </section>
+
+        <!-- Popular Routes -->
+        <section class="flight-section">
+
+            <div class="flight-section-heading">
+                <span>POPULAR DOMESTIC ROUTES</span>
+                <h2>Explore India's Busy Flight Routes</h2>
+                <p>
+                    Discover popular connections between major Indian cities.
+                </p>
+            </div>
+
+            <div class="flight-route-grid">
+
+                <article class="flight-route-card">
+                    <div class="route-icon">🏙️</div>
+                    <h3>Delhi to Mumbai</h3>
+                    <p>Capital city to India's financial centre.</p>
+                    <span>New Delhi → Mumbai</span>
+                </article>
+
+                <article class="flight-route-card">
+                    <div class="route-icon">🌊</div>
+                    <h3>Mumbai to Goa</h3>
+                    <p>Fly towards India's beautiful western coastline.</p>
+                    <span>Mumbai → Goa</span>
+                </article>
+
+                <article class="flight-route-card">
+                    <div class="route-icon">🏛️</div>
+                    <h3>Delhi to Jaipur</h3>
+                    <p>Explore Rajasthan's royal heritage and forts.</p>
+                    <span>New Delhi → Jaipur</span>
+                </article>
+
+                <article class="flight-route-card">
+                    <div class="route-icon">🌴</div>
+                    <h3>Bengaluru to Kochi</h3>
+                    <p>Connect India's technology hub with Kerala.</p>
+                    <span>Bengaluru → Kochi</span>
+                </article>
+
+                <article class="flight-route-card">
+                    <div class="route-icon">⛰️</div>
+                    <h3>Delhi to Srinagar</h3>
+                    <p>Discover the beautiful landscapes of Kashmir.</p>
+                    <span>New Delhi → Srinagar</span>
+                </article>
+
+                <article class="flight-route-card">
+                    <div class="route-icon">🌆</div>
+                    <h3>Bhopal to Hyderabad</h3>
+                    <p>Travel between Madhya Pradesh and Telangana.</p>
+                    <span>Bhopal → Hyderabad</span>
+                </article>
+
+            </div>
+
+        </section>
+
+        <!-- Airports -->
+        <section class="flight-airport-section">
+
+            <div class="flight-section-heading">
+                <span>INDIAN AVIATION</span>
+                <h2>Major Airports of India</h2>
+                <p>
+                    Explore important airports connecting cities across India.
+                </p>
+            </div>
+
+            <div class="airport-grid">
+
+                <article class="airport-card">
+                    <span>✈️</span>
+                    <h3>Indira Gandhi International Airport</h3>
+                    <p>New Delhi, Delhi</p>
+                    <small>Airport Code: DEL</small>
+                </article>
+
+                <article class="airport-card">
+                    <span>✈️</span>
+                    <h3>Chhatrapati Shivaji Maharaj International Airport</h3>
+                    <p>Mumbai, Maharashtra</p>
+                    <small>Airport Code: BOM</small>
+                </article>
+
+                <article class="airport-card">
+                    <span>✈️</span>
+                    <h3>Kempegowda International Airport</h3>
+                    <p>Bengaluru, Karnataka</p>
+                    <small>Airport Code: BLR</small>
+                </article>
+
+                <article class="airport-card">
+                    <span>✈️</span>
+                    <h3>Rajiv Gandhi International Airport</h3>
+                    <p>Hyderabad, Telangana</p>
+                    <small>Airport Code: HYD</small>
+                </article>
+
+                <article class="airport-card">
+                    <span>✈️</span>
+                    <h3>Devi Ahilya Bai Holkar Airport</h3>
+                    <p>Indore, Madhya Pradesh</p>
+                    <small>Airport Code: IDR</small>
+                </article>
+
+                <article class="airport-card">
+                    <span>✈️</span>
+                    <h3>Netaji Subhas Chandra Bose International Airport</h3>
+                    <p>Kolkata, West Bengal</p>
+                    <small>Airport Code: CCU</small>
+                </article>
+
+            </div>
+
+        </section>
+
+        <!-- Indian Aviation Infrastructure -->
+        <section class="aviation-info-section">
+
+            <div class="aviation-info-content">
+
+                <span>INDIA'S GROWING CONNECTIVITY</span>
+
+                <h2>
+                    Connecting Cities, Cultures and Communities
+                </h2>
+
+                <p>
+                    India's aviation network connects metropolitan cities,
+                    regional destinations and remote areas. Airports and
+                    regional connectivity initiatives help make air travel
+                    accessible to more people.
+                </p>
+
+                <div class="aviation-features">
+
+                    <div>
+                        <strong>UDAN</strong>
+                        <p>Regional air connectivity initiative.</p>
+                    </div>
+
+                    <div>
+                        <strong>Airports</strong>
+                        <p>Infrastructure connecting Indian destinations.</p>
+                    </div>
+
+                    <div>
+                        <strong>Domestic Travel</strong>
+                        <p>Explore different regions of India.</p>
+                    </div>
+
+                </div>
+
+            </div>
+
+            <div class="aviation-image">
+                <img
+                    src="https://images.unsplash.com/photo-1436491865332-7a61a109cc05?auto=format&fit=crop&w=1000&q=85"
+                    alt="Passenger airplane flying above the clouds">
+            </div>
+
+        </section>
+
+        <!-- Travel Tips -->
+        <section class="flight-tips-section">
+
+            <div class="flight-section-heading">
+                <span>TRAVEL SMART</span>
+                <h2>Useful Flight Travel Tips</h2>
+            </div>
+
+            <div class="flight-tips-grid">
+
+                <article>
+                    <span>🪪</span>
+                    <h3>Carry Valid ID</h3>
+                    <p>
+                        Keep a valid government-approved identity document
+                        and your travel details ready.
+                    </p>
+                </article>
+
+                <article>
+                    <span>🧳</span>
+                    <h3>Check Baggage Rules</h3>
+                    <p>
+                        Check your airline's cabin and check-in baggage
+                        allowance before travelling.
+                    </p>
+                </article>
+
+                <article>
+                    <span>⏰</span>
+                    <h3>Reach Early</h3>
+                    <p>
+                        Allow enough time for airport entry, check-in
+                        and security procedures.
+                    </p>
+                </article>
+
+                <article>
+                    <span>📱</span>
+                    <h3>Keep Your Ticket Ready</h3>
+                    <p>
+                        Save your booking confirmation and boarding pass
+                        on your phone.
+                    </p>
+                </article>
+
+            </div>
+
+        </section>
+
+        <!-- Final CTA -->
+        <section class="flight-cta">
+
+            <h2>India Is Waiting to Be Explored</h2>
+
+            <p>
+                Choose your destination and start planning your next journey.
+            </p>
+
+            <a href="holidays.html" class="flight-cta-btn">
+                Explore Indian Destinations →
+            </a>
+
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+
+        <div class="footer-content">
+
+            <div>
+                <h2>✈ TripEasy</h2>
+                <p>
+                    Your travel companion for discovering incredible India.
+                </p>
+            </div>
+
+            <div>
+                <h3>Explore</h3>
+                <a href="flight.html">Flights</a>
+                <a href="hotel.html">Hotels</a>
+                <a href="trains.html">Trains</a>
+                <a href="buses.html">Buses</a>
+            </div>
+
+            <div>
+                <h3>TripEasy</h3>
+                <a href="holidays.html">Holidays</a>
+                <a href="offers.html">Offers</a>
+                <a href="login.html">Login</a>
+                <a href="signup.html">Sign Up</a>
+            </div>
+
         </div>
 
-        <form class="search-panel" action="booking.html" method="GET">
-            <input type="hidden" name="type" value="Flight">
-            <div class="search-field">
-                <label for="flightFrom">From</label>
-                <input type="text" id="flightFrom" name="from" placeholder="Delhi (DEL)" required>
-            </div>
-            <div class="search-field">
-                <label for="flightTo">To</label>
-                <input type="text" id="flightTo" name="to" placeholder="Mumbai (BOM)" required>
-            </div>
-            <div class="search-field">
-                <label for="flightDate">Departure</label>
-                <input type="date" id="flightDate" name="date" required>
-            </div>
-            <div class="search-field">
-                <label for="flightTravellers">Travellers</label>
-                <select id="flightTravellers" name="travellers">
-                    <option value="1 Traveller">1 Traveller</option>
-                    <option value="2 Travellers">2 Travellers</option>
-                    <option value="3 Travellers">3 Travellers</option>
-                    <option value="4+ Travellers">4+ Travellers</option>
-                </select>
-            </div>
-            <button type="submit">Search Flights</button>
-        </form>
-    </section>
-
-    <section class="info-section">
-        <h2>Why book with TripEasy?</h2>
-        <div class="info-grid">
-            <div class="info-card">
-                <div class="icon">💰</div>
-                <h3>Compare Prices</h3>
-                <p>Explore options that match your budget.</p>
-            </div>
-            <div class="info-card">
-                <div class="icon">🧳</div>
-                <h3>Flexible Travel</h3>
-                <p>Plan your journey around your schedule.</p>
-            </div>
-            <div class="info-card">
-                <div class="icon">🌍</div>
-                <h3>Explore More</h3>
-                <p>Discover new places for your next trip.</p>
-            </div>
+        <div class="footer-bottom">
+            <p>© <span id="currentYear"></span> TripEasy. All rights reserved.</p>
+            <p>Made for exploring Incredible India 🇮🇳</p>
         </div>
-    </section>
 
-    <footer>
-        <p>© 2026 TripEasy | Your journey starts here.</p>
     </footer>
 
-    <script src="https://cloudflare.com"></script>
-    <script src="tripeasy.js"></script>
 </body>
 </html>

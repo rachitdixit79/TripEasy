@@ -1,0 +1,487 @@
+
+/* =========================================
+   TRIPEASY - INDIAN RAILWAYS PAGE
+   File: trains.css
+========================================= */
+
+.train-page {
+    background: #f7f5ef;
+    color: #24332d;
+}
+
+/* Hero section */
+.train-hero {
+    min-height: 480px;
+    padding: 85px 7%;
+    display: flex;
+    align-items: center;
+    background:
+        linear-gradient(90deg, rgba(10, 43, 34, 0.94), rgba(10, 43, 34, 0.55)),
+        url("https://images.unsplash.com/photo-1474487548417-781cb71495f3?auto=format&fit=crop&w=1800&q=85")
+        center/cover no-repeat;
+    color: #fff;
+}
+
+.train-hero-content {
+    max-width: 700px;
+}
+
+.train-hero .eyebrow {
+    color: #ffcf78;
+    font-weight: 700;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    margin-bottom: 18px;
+}
+
+.train-hero h1 {
+    font-size: clamp(2.5rem, 5vw, 4.5rem);
+    line-height: 1.12;
+    margin-bottom: 20px;
+}
+
+.train-hero p {
+    max-width: 590px;
+    line-height: 1.8;
+    font-size: 1.08rem;
+    color: #e8eee9;
+}
+
+/* Search section */
+.train-search-section {
+    padding: 0 7%;
+    margin-top: -55px;
+    position: relative;
+    z-index: 2;
+}
+
+.train-search-box {
+    background: #fff;
+    padding: 30px;
+    border-radius: 16px;
+    box-shadow: 0 15px 45px rgba(20, 45, 35, 0.15);
+    border-top: 5px solid #a52a36;
+}
+
+.train-search-box h2 {
+    color: #164c38;
+    margin-bottom: 22px;
+    font-size: 1.65rem;
+}
+
+.train-search-form {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr) auto;
+    gap: 15px;
+    align-items: end;
+}
+
+.train-field {
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+}
+
+.train-field label {
+    font-weight: 700;
+    color: #34463e;
+    font-size: 0.9rem;
+}
+
+.train-field input,
+.train-field select {
+    width: 100%;
+    padding: 14px;
+    border: 1px solid #d9ded9;
+    border-radius: 8px;
+    background: #fbfcfa;
+    color: #253b31;
+    font: inherit;
+    outline: none;
+}
+
+.train-field input:focus,
+.train-field select:focus {
+    border-color: #18734e;
+    box-shadow: 0 0 0 3px rgba(24, 115, 78, 0.12);
+}
+
+.train-search-btn {
+    padding: 15px 25px;
+    background: #a52a36;
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.train-search-btn:hover {
+    background: #7d1d29;
+    transform: translateY(-2px);
+}
+
+/* General sections */
+.train-section {
+    padding: 75px 7%;
+}
+
+.train-section-heading {
+    text-align: center;
+    max-width: 720px;
+    margin: 0 auto 38px;
+}
+
+.train-section-heading span {
+    color: #a52a36;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    font-size: 0.85rem;
+}
+
+.train-section-heading h2 {
+    color: #164c38;
+    font-size: clamp(1.8rem, 3vw, 2.6rem);
+    margin: 12px 0;
+}
+
+.train-section-heading p {
+    color: #68766e;
+    line-height: 1.7;
+}
+
+/* Train category cards */
+.train-category-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 22px;
+}
+
+.train-category-card {
+    background: #fff;
+    padding: 27px 22px;
+    border-radius: 13px;
+    border: 1px solid #e5e9e3;
+    transition: 0.3s;
+}
+
+.train-category-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 12px 30px rgba(22, 76, 56, 0.1);
+    border-color: #d7b46a;
+}
+
+.train-category-icon {
+    width: 58px;
+    height: 58px;
+    display: grid;
+    place-items: center;
+    background: #e8f2eb;
+    border-radius: 12px;
+    font-size: 1.8rem;
+    margin-bottom: 18px;
+}
+
+.train-category-card h3 {
+    color: #164c38;
+    margin-bottom: 12px;
+    font-size: 1.2rem;
+}
+
+.train-category-card p {
+    color: #69776e;
+    line-height: 1.65;
+    font-size: 0.94rem;
+}
+
+/* Popular routes */
+.train-routes-section {
+    background: #eaf0e9;
+}
+
+.train-route-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.train-route-card {
+    background: #fff;
+    border-radius: 12px;
+    padding: 24px;
+    border-left: 5px solid #a52a36;
+    box-shadow: 0 5px 20px rgba(20, 50, 35, 0.05);
+}
+
+.train-route-card h3 {
+    color: #164c38;
+    margin-bottom: 14px;
+}
+
+.train-route-card p {
+    color: #68766e;
+    line-height: 1.7;
+    margin-bottom: 8px;
+}
+
+.train-route-card strong {
+    color: #a52a36;
+}
+
+/* Vande Bharat feature */
+.vande-feature {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 45px;
+    align-items: center;
+}
+
+.vande-image {
+    min-height: 350px;
+    border-radius: 16px;
+    background:
+        url("https://images.unsplash.com/photo-1532105956626-9569c03602f6?auto=format&fit=crop&w=1200&q=85")
+        center/cover no-repeat;
+}
+
+.vande-content h2 {
+    color: #164c38;
+    font-size: 2.3rem;
+    margin-bottom: 18px;
+}
+
+.vande-content p {
+    color: #68766e;
+    line-height: 1.8;
+    margin-bottom: 15px;
+}
+
+.vande-content ul {
+    padding-left: 22px;
+    color: #344b3e;
+    line-height: 2;
+}
+
+/* Major railway stations */
+.station-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 18px;
+}
+
+.station-card {
+    padding: 22px;
+    background: #fff;
+    border-radius: 10px;
+    border-bottom: 4px solid #d7b46a;
+}
+
+.station-card h3 {
+    color: #164c38;
+    margin-bottom: 9px;
+}
+
+.station-card p {
+    color: #68766e;
+    line-height: 1.6;
+    font-size: 0.93rem;
+}
+
+/* Scenic railway journeys */
+.scenic-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+}
+
+.scenic-card {
+    overflow: hidden;
+    border-radius: 14px;
+    background: #fff;
+    box-shadow: 0 7px 25px rgba(20, 50, 35, 0.08);
+}
+
+.scenic-card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    display: block;
+}
+
+.scenic-card-content {
+    padding: 22px;
+}
+
+.scenic-card-content h3 {
+    color: #164c38;
+    margin-bottom: 10px;
+}
+
+.scenic-card-content p {
+    color: #68766e;
+    line-height: 1.7;
+}
+
+/* Railway infrastructure */
+.train-infrastructure {
+    background: #164c38;
+    color: #fff;
+}
+
+.train-infrastructure .train-section-heading h2 {
+    color: #fff;
+}
+
+.train-infrastructure .train-section-heading p {
+    color: #d7e4da;
+}
+
+.train-infrastructure .train-section-heading span {
+    color: #ffcf78;
+}
+
+.train-infra-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.train-infra-card {
+    padding: 25px;
+    background: rgba(255, 255, 255, 0.09);
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    border-radius: 12px;
+}
+
+.train-infra-card h3 {
+    color: #ffcf78;
+    margin-bottom: 12px;
+}
+
+.train-infra-card p {
+    color: #e0ebe2;
+    line-height: 1.7;
+}
+
+/* Travel tips */
+.train-tips {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 18px;
+}
+
+.train-tip {
+    background: #fff;
+    padding: 23px;
+    border-radius: 10px;
+    border-left: 4px solid #18734e;
+}
+
+.train-tip h3 {
+    color: #164c38;
+    margin-bottom: 9px;
+}
+
+.train-tip p {
+    color: #68766e;
+    line-height: 1.7;
+}
+
+/* CTA */
+.train-cta {
+    margin: 30px 7% 75px;
+    padding: 55px 30px;
+    text-align: center;
+    background: linear-gradient(120deg, #a52a36, #731f2a);
+    border-radius: 16px;
+    color: #fff;
+}
+
+.train-cta h2 {
+    font-size: 2rem;
+    margin-bottom: 14px;
+}
+
+.train-cta p {
+    color: #f5e6e7;
+    margin-bottom: 23px;
+    line-height: 1.7;
+}
+
+.train-cta a {
+    display: inline-block;
+    padding: 13px 25px;
+    border-radius: 7px;
+    background: #fff;
+    color: #8d2530;
+    text-decoration: none;
+    font-weight: 700;
+    transition: 0.3s;
+}
+
+.train-cta a:hover {
+    background: #ffdfaa;
+}
+
+/* Responsive design */
+@media (max-width: 1000px) {
+    .train-search-form {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .train-category-grid,
+    .station-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .train-route-grid,
+    .scenic-grid,
+    .train-infra-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 650px) {
+    .train-hero {
+        min-height: 390px;
+        padding: 65px 6%;
+    }
+
+    .train-search-section {
+        padding: 0 5%;
+    }
+
+    .train-search-box {
+        padding: 22px;
+    }
+
+    .train-search-form,
+    .train-category-grid,
+    .train-route-grid,
+    .station-grid,
+    .scenic-grid,
+    .train-infra-grid,
+    .train-tips,
+    .vande-feature {
+        grid-template-columns: 1fr;
+    }
+
+    .train-section {
+        padding: 55px 6%;
+    }
+
+    .vande-content h2 {
+        font-size: 1.8rem;
+    }
+
+    .train-cta {
+        margin: 15px 5% 55px;
+        padding: 40px 20px;
+    }
+
+    .train-cta h2 {
+        font-size: 1.6rem;
+    }
+}

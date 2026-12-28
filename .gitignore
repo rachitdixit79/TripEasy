@@ -1,1 +1,25 @@
+# macOS system files
 .DS_Store
+.AppleDouble
+.LSOverride
+
+# Windows system files
+Thumbs.db
+Desktop.ini
+
+# Editor temporary files
+*.swp
+*.swo
+*~
+
+# VS Code local workspace settings
+.vscode/
+
+# Temporary and backup files
+*.tmp
+*.bak
+*.old
+
+# Log files
+*.log
+
