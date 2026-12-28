@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Buses | TripEasy</title>
+    <link rel="stylesheet" href="tripeasy.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <a href="index.html" class="logo">✈️ TripEasy</a>
+        <nav>
+            <a href="flight.html">Flights</a>
+            <a href="hotel.html">Hotels</a>
+            <a href="trains.html">Trains</a>
+            <a href="buses.html" class="active">Buses</a>
+            <a href="holidays.html">Holidays</a>
+            <a href="offers.html">Offers</a>
+        </nav>
+        <div class="account-links">
+            <a href="login.html" class="login-btn">Login</a>
+            <a href="signup.html" class="signup-btn">Sign Up</a>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Book Your Bus Journey 🚌</h1>
+            <p>Plan comfortable trips between your favourite cities.</p>
+        </div>
+
+        <form class="search-panel" action="booking.html" method="GET">
+            <input type="hidden" name="type" value="Bus">
+            <div class="search-field">
+                <label for="busFrom">Leaving from</label>
+                <input type="text" id="busFrom" name="from" placeholder="Bhopal" required>
+            </div>
+            <div class="search-field">
+                <label for="busTo">Going to</label>
+                <input type="text" id="busTo" name="to" placeholder="Indore" required>
+            </div>
+            <div class="search-field">
+                <label for="busDate">Travel date</label>
+                <input type="date" id="busDate" name="date" required>
+            </div>
+            <div class="search-field">
+                <label for="busPassengers">Passengers</label>
+                <select id="busPassengers" name="passengers">
+                    <option value="1 Passenger">1 Passenger</option>
+                    <option value="2 Passengers">2 Passengers</option>
+                    <option value="3 Passengers">3 Passengers</option>
+                    <option value="4+ Passengers">4+ Passengers</option>
+                </select>
+            </div>
+            <button type="submit">Search Buses</button>
+        </form>
+    </section>
+
+    <section class="info-section">
+        <h2>Why travel by bus?</h2>
+        <div class="info-grid">
+            <div class="info-card">
+                <div class="icon">💸</div>
+                <h3>Budget friendly</h3>
+                <p>Explore journeys that fit your budget.</p>
+            </div>
+            <div class="info-card">
+                <div class="icon">🌙</div>
+                <h3>Overnight trips</h3>
+                <p>Plan longer journeys around your schedule.</p>
+            </div>
+            <div class="info-card">
+                <div class="icon">📍</div>
+                <h3>More destinations</h3>
+                <p>Discover places along popular routes.</p>
+            </div>
+        </div>
+        <p class="demo-note">This is a demo page. Live bus operators and seat availability are not connected.</p>
+    </section>
+
+    <footer>
+        <p>© 2026 TripEasy | Travel with ease.</p>
+    </footer>
+
+    <script src="https://cloudflare.com"></script>
+    <script src="tripeasy.js"></script>
+</body>
+</html>

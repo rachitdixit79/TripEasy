@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TripEasy | Login</title>
+    <link rel="stylesheet" href="tripeasy.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <a href="index.html" class="logo">✈️ TripEasy</a>
+        <nav>
+            <a href="flight.html">Flights</a>
+            <a href="hotel.html">Hotels</a>
+            <a href="trains.html">Trains</a>
+            <a href="buses.html">Buses</a>
+            <a href="holidays.html">Holidays</a>
+            <a href="offers.html">Offers</a>
+        </nav>
+        <div class="account-links">
+            <a href="login.html" class="login-btn">Login</a>
+            <a href="signup.html" class="signup-btn">Sign Up</a>
+        </div>
+    </header>
+
+    <div class="login-container">
+        <h1>Welcome Back</h1>
+        <p>Log in to manage your TripEasy bookings.</p>
+
+        <form id="loginForm">
+            <label for="loginEmail">Email Address</label>
+            <input type="email" id="loginEmail" placeholder="Enter your email" required>
+
+            <label for="loginPassword">Password</label>
+            <input type="password" id="loginPassword" placeholder="Enter your password" required>
+
+            <button type="submit">Login</button>
+        </form>
+
+        <p style="margin-top: 18px;">Don't have an account? <a href="signup.html">Sign Up</a></p>
+    </div>
+
+    <script src="https://cloudflare.com"></script>
+    <script src="tripeasy.js"></script>
+</body>
+</html>

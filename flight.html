@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flights | TripEasy</title>
+    <link rel="stylesheet" href="tripeasy.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <a href="index.html" class="logo">✈️ TripEasy</a>
+        <nav>
+            <a href="flight.html" class="active">Flights</a>
+            <a href="hotel.html">Hotels</a>
+            <a href="trains.html">Trains</a>
+            <a href="buses.html">Buses</a>
+            <a href="holidays.html">Holidays</a>
+            <a href="offers.html">Offers</a>
+        </nav>
+        <div class="account-links">
+            <a href="login.html" class="login-btn">Login</a>
+            <a href="signup.html" class="signup-btn">Sign Up</a>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Find Your Perfect Flight ✈️</h1>
+            <p>Compare your travel options and plan your next journey.</p>
+        </div>
+
+        <form class="search-panel" action="booking.html" method="GET">
+            <input type="hidden" name="type" value="Flight">
+            <div class="search-field">
+                <label for="flightFrom">From</label>
+                <input type="text" id="flightFrom" name="from" placeholder="Delhi (DEL)" required>
+            </div>
+            <div class="search-field">
+                <label for="flightTo">To</label>
+                <input type="text" id="flightTo" name="to" placeholder="Mumbai (BOM)" required>
+            </div>
+            <div class="search-field">
+                <label for="flightDate">Departure</label>
+                <input type="date" id="flightDate" name="date" required>
+            </div>
+            <div class="search-field">
+                <label for="flightTravellers">Travellers</label>
+                <select id="flightTravellers" name="travellers">
+                    <option value="1 Traveller">1 Traveller</option>
+                    <option value="2 Travellers">2 Travellers</option>
+                    <option value="3 Travellers">3 Travellers</option>
+                    <option value="4+ Travellers">4+ Travellers</option>
+                </select>
+            </div>
+            <button type="submit">Search Flights</button>
+        </form>
+    </section>
+
+    <section class="info-section">
+        <h2>Why book with TripEasy?</h2>
+        <div class="info-grid">
+            <div class="info-card">
+                <div class="icon">💰</div>
+                <h3>Compare Prices</h3>
+                <p>Explore options that match your budget.</p>
+            </div>
+            <div class="info-card">
+                <div class="icon">🧳</div>
+                <h3>Flexible Travel</h3>
+                <p>Plan your journey around your schedule.</p>
+            </div>
+            <div class="info-card">
+                <div class="icon">🌍</div>
+                <h3>Explore More</h3>
+                <p>Discover new places for your next trip.</p>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>© 2026 TripEasy | Your journey starts here.</p>
+    </footer>
+
+    <script src="https://cloudflare.com"></script>
+    <script src="tripeasy.js"></script>
+</body>
+</html>

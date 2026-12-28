@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trains | TripEasy</title>
+    <link rel="stylesheet" href="tripeasy.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <a href="index.html" class="logo">✈️ TripEasy</a>
+        <nav>
+            <a href="flight.html">Flights</a>
+            <a href="hotel.html">Hotels</a>
+            <a href="trains.html" class="active">Trains</a>
+            <a href="buses.html">Buses</a>
+            <a href="holidays.html">Holidays</a>
+            <a href="offers.html">Offers</a>
+        </nav>
+        <div class="account-links">
+            <a href="login.html" class="login-btn">Login</a>
+            <a href="signup.html" class="signup-btn">Sign Up</a>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Train Journeys Made Easy 🚆</h1>
+            <p>Start planning your next rail journey.</p>
+        </div>
+
+        <form class="search-panel" action="booking.html" method="GET">
+            <input type="hidden" name="type" value="Train">
+            <div class="search-field">
+                <label for="trainFrom">From station or city</label>
+                <input type="text" id="trainFrom" name="from" placeholder="Bhopal" required>
+            </div>
+            <div class="search-field">
+                <label for="trainTo">To station or city</label>
+                <input type="text" id="trainTo" name="to" placeholder="Indore" required>
+            </div>
+            <div class="search-field">
+                <label for="trainDate">Journey date</label>
+                <input type="date" id="trainDate" name="date" required>
+            </div>
+            <button type="submit">Search Trains</button>
+        </form>
+    </section>
+
+    <section class="info-section">
+        <h2>Travel your way</h2>
+        <div class="info-grid">
+            <div class="info-card">
+                <div class="icon">🛏️</div>
+                <h3>Sleeper</h3>
+                <p>Explore sleeper-class travel options.</p>
+            </div>
+            <div class="info-card">
+                <div class="icon">❄️</div>
+                <h3>AC Classes</h3>
+                <p>Compare available comfort classes.</p>
+            </div>
+            <div class="info-card">
+                <div class="icon">📅</div>
+                <h3>Plan Ahead</h3>
+                <p>Choose your journey date in advance.</p>
+            </div>
+        </div>
+        <p class="demo-note">Train availability and ticket booking are not connected to a live railway service on this demo website.</p>
+    </section>
+
+    <footer>
+        <p>© 2026 TripEasy | Enjoy the journey.</p>
+    </footer>
+
+    <script src="https://cloudflare.com"></script>
+    <script src="tripeasy.js"></script>
+</body>
+</html>

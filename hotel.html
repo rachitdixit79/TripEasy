@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hotels | TripEasy</title>
+    <link rel="stylesheet" href="tripeasy.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <a href="index.html" class="logo">✈️ TripEasy</a>
+        <nav>
+            <a href="flight.html">Flights</a>
+            <a href="hotel.html" class="active">Hotels</a>
+            <a href="trains.html">Trains</a>
+            <a href="buses.html">Buses</a>
+            <a href="holidays.html">Holidays</a>
+            <a href="offers.html">Offers</a>
+        </nav>
+        <div class="account-links">
+            <a href="login.html" class="login-btn">Login</a>
+            <a href="signup.html" class="signup-btn">Sign Up</a>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Find Your Perfect Stay 🏨</h1>
+            <p>Discover comfortable stays for every budget.</p>
+        </div>
+
+        <form class="search-panel" action="booking.html" method="GET">
+            <input type="hidden" name="type" value="Hotel">
+            <div class="search-field">
+                <label for="destination">Destination or city</label>
+                <input type="text" id="destination" name="city" placeholder="Goa, Jaipur, Manali..." required>
+            </div>
+            <div class="search-field">
+                <label for="checkin">Check-in</label>
+                <input type="date" id="checkin" name="checkin" required>
+            </div>
+            <div class="search-field">
+                <label for="checkout">Check-out</label>
+                <input type="date" id="checkout" name="checkout" required>
+            </div>
+            <div class="search-field">
+                <label for="guests">Guests</label>
+                <select id="guests" name="guests">
+                    <option value="1 Guest">1 Guest</option>
+                    <option value="2 Guests">2 Guests</option>
+                    <option value="3 Guests">3 Guests</option>
+                    <option value="4+ Guests">4+ Guests</option>
+                </select>
+            </div>
+            <button type="submit">Search Stays</button>
+        </form>
+    </section>
+
+    <section class="destinations">
+        <h2>Popular destinations</h2>
+        <div class="destination-grid">
+            <div class="destination-card goa">
+                <div>
+                    <h3>Goa</h3>
+                    <p>Beach resorts and relaxing stays.</p>
+                    <a href="booking.html?type=Hotel&city=Goa">Explore Goa →</a>
+                </div>
+            </div>
+            <div class="destination-card jaipur">
+                <div>
+                    <h3>Jaipur</h3>
+                    <p>Heritage hotels and royal experiences.</p>
+                    <a href="booking.html?type=Hotel&city=Jaipur">Explore Jaipur →</a>
+                </div>
+            </div>
+            <div class="destination-card manali">
+                <div>
+                    <h3>Manali</h3>
+                    <p>Mountain views and peaceful retreats.</p>
+                    <a href="booking.html?type=Hotel&city=Manali">Explore Manali →</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>© 2026 TripEasy | Find your home away from home.</p>
+    </footer>
+
+    <script src="https://cloudflare.com"></script>
+    <script src="tripeasy.js"></script>
+</body>
+</html>

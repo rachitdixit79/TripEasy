@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>TripEasy - Book Flights, Hotels, Buses and Trains</title>
+
+<meta name="description" content="Explore and plan your journey with TripEasy. Discover flights, hotels, buses and trains for your next trip.">
+
+<meta name="keywords" content="TripEasy, travel booking, flight booking, hotel booking, bus booking, train booking">
+    <link rel="stylesheet" href="tripeasy.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <a href="index.html" class="logo">✈️ TripEasy</a>
+        <nav>
+            <a href="flight.html">Flights</a>
+            <a href="hotel.html">Hotels</a>
+            <a href="trains.html">Trains</a>
+            <a href="buses.html">Buses</a>
+            <a href="holidays.html">Holidays</a>
+            <a href="offers.html">Offers</a>
+        </nav>
+        <div class="account-links">
+            <a href="login.html" class="login-btn">Login</a>
+            <a href="signup.html" class="signup-btn">Sign Up</a>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Explore India & Beyond with Ease</h1>
+            <p>Compare flights, hotels, trains, and holiday packages all in one place.</p>
+        </div>
+
+        <form class="search-panel" id="homeSearchForm">
+            <div class="search-field">
+                <label for="from">From</label>
+                <input type="text" id="from" placeholder="Bhopal (BHO)" required>
+            </div>
+            <div class="search-field">
+                <label for="to">To</label>
+                <input type="text" id="to" placeholder="Delhi (DEL)" required>
+            </div>
+            <div class="search-field">
+                <label for="departure">Departure</label>
+                <input type="date" id="departure" required>
+            </div>
+            <div class="search-field">
+                <label for="travellers">Travellers</label>
+                <select id="travellers">
+                    <option value="1 Traveller">1 Traveller</option>
+                    <option value="2 Travellers">2 Travellers</option>
+                    <option value="3 Travellers">3 Travellers</option>
+                    <option value="4+ Travellers">4+ Travellers</option>
+                </select>
+            </div>
+            <button type="submit">Search</button>
+        </form>
+    </section>
+
+    <section class="destinations">
+        <h2>Popular Destinations</h2>
+        <div class="destination-grid">
+            <div class="destination-card goa">
+                <div>
+                    <h3>Goa</h3>
+                    <p>Sun-kissed beaches & vibrant nightlife.</p>
+                    <a href="holidays.html">Explore Goa →</a>
+                </div>
+            </div>
+            <div class="destination-card jaipur">
+                <div>
+                    <h3>Jaipur</h3>
+                    <p>Royal forts, palaces & rich heritage.</p>
+                    <a href="holidays.html">Explore Jaipur →</a>
+                </div>
+            </div>
+            <div class="destination-card manali">
+                <div>
+                    <h3>Manali</h3>
+                    <p>Snowy peaks & peaceful mountain retreats.</p>
+                    <a href="holidays.html">Explore Manali →</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="offers">
+        <h2>Quick Travel Services</h2>
+        <div class="offer-grid">
+            <a href="flight.html" class="offer-card">
+                <div class="icon">✈️</div>
+                <h3>Domestic Flights</h3>
+                <p>Compare fares across major routes.</p>
+            </a>
+            <a href="hotel.html" class="offer-card">
+                <div class="icon">🏨</div>
+                <h3>Comfort Stays</h3>
+                <p>Find budget to luxury hotels.</p>
+            </a>
+            <a href="trains.html" class="offer-card">
+                <div class="icon">🚆</div>
+                <h3>Rail Journeys</h3>
+                <p>Plan sleeper and AC train trips.</p>
+            </a>
+            <a href="buses.html" class="offer-card">
+                <div class="icon">🚌</div>
+                <h3>Intercity Buses</h3>
+                <p>Overnight & budget bus travel.</p>
+            </a>
+        </div>
+    </section>
+
+    <footer>
+        <p>© 2026 TripEasy | Your journey starts here.</p>
+    </footer>
+
+    <script src="https://cloudflare.com"></script>
+    <script src="tripeasy.js"></script>
+</body>
+</html>
