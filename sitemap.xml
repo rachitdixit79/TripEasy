@@ -1,24 +1,37 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+
     <url>
         <loc>https://tripeasy.online/</loc>
     </url>
+
     <url>
         <loc>https://tripeasy.online/flight.html</loc>
     </url>
+
     <url>
         <loc>https://tripeasy.online/hotel.html</loc>
     </url>
+
     <url>
         <loc>https://tripeasy.online/trains.html</loc>
     </url>
+
     <url>
         <loc>https://tripeasy.online/buses.html</loc>
     </url>
+
     <url>
         <loc>https://tripeasy.online/holidays.html</loc>
     </url>
+
     <url>
         <loc>https://tripeasy.online/offers.html</loc>
     </url>
+
+    <url>
+        <loc>https://tripeasy.online/contact.html</loc>
+    </url>
+
 </urlset>
+
